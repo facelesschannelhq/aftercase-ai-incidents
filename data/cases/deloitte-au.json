@@ -1,0 +1,54 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "deloitte-au",
+ "url": "https://aftercase.io/case/deloitte-au/",
+ "title": "Deloitte refunds Australian government over AI errors",
+ "headline": "Refund on A$440k contract",
+ "date": "2025-10",
+ "year": 2025,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Consulting / government",
+ "region": "Australia",
+ "country": "Australia",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Deloitte acknowledged AI use and made a partial refund"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Contract and professional standards already required accurate references; the refund came under the existing contract.",
+  "industry": "Consulting & professional services",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 0.064,
+  "type": "refund",
+  "as_reported": "A$97,000+"
+ },
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "AP via Yahoo",
+   "url": "https://www.yahoo.com/news/articles/deloitte-partially-refund-australian-government-070855665.html",
+   "archive_url": "https://web.archive.org/web/202510/https://www.yahoo.com/news/articles/deloitte-partially-refund-australian-government-070855665.html"
+  },
+  {
+   "label": "CFO Dive",
+   "url": "https://www.cfodive.com/news/deloitte-refunds-60k-report-ai-errors-australian-government-accounting/803321/",
+   "archive_url": "https://web.archive.org/web/202510/https://www.cfodive.com/news/deloitte-refunds-60k-report-ai-errors-australian-government-accounting/803321/"
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/",
+   "archive_url": "https://web.archive.org/web/202510/https://www.theregister.com/2025/10/06/deloitte_ai_report_australia/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

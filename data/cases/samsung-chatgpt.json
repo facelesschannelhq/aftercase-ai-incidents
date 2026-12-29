@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "samsung-chatgpt",
+ "url": "https://aftercase.io/case/samsung-chatgpt/",
+ "title": "Samsung source code pasted into ChatGPT",
+ "headline": "Company-wide AI ban",
+ "date": "2023-04",
+ "year": 2023,
+ "category": "Data leaks",
+ "kind": "Shadow AI data leak",
+ "sector": "Electronics",
+ "region": "South Korea",
+ "country": "South Korea",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Samsung's internal restriction, reported by Bloomberg"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Existing confidentiality and information-security rules already covered pasting secrets into outside tools.",
+  "industry": "Manufacturing & electronics",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Bloomberg via Yahoo",
+   "url": "https://ca.finance.yahoo.com/news/samsung-bans-generative-ai-staff-004831399.html",
+   "archive_url": "https://web.archive.org/web/202304/https://ca.finance.yahoo.com/news/samsung-bans-generative-ai-staff-004831399.html"
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2023/05/02/samsung_generative_ai_ban/",
+   "archive_url": "https://web.archive.org/web/202304/https://www.theregister.com/2023/05/02/samsung_generative_ai_ban/"
+  },
+  {
+   "label": "Business Standard / Bloomberg",
+   "url": "https://business-standard.com/amp/technology/tech-news/samsung-bans-employees-from-using-ai-after-spotting-chatgpt-data-leak-123050200197_1.html",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

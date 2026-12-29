@@ -1,0 +1,73 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "tinubu-deepfake-audio",
+ "url": "https://aftercase.io/case/tinubu-deepfake-audio/",
+ "title": "AI-cloned 'Tinubu' voice note goes viral; wrong man blamed first",
+ "headline": "Fake presidential audio, then a wrong accusation",
+ "date": "2026-06",
+ "year": 2026,
+ "category": "Deepfakes & voice clones",
+ "kind": "Political deepfake",
+ "sector": "Government / elections",
+ "region": "Nigeria",
+ "country": "Nigeria",
+ "africa_lens": true,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "Arrest and charges; the suspect's role is disputed; no court outcome reported"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Cybercrime law was used after the fact, while no framework helps people tell a fake presidential voice note from a real one in time.",
+  "industry": "Elections & politics",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Nigeria Police Force investigation and prosecution",
+   "stage": "Suspect arrested in June 2026 and later remanded; released in July 2026 as police filed fresh charges; his role is disputed; no verdict reported",
+   "date": "2026-07-13"
+  }
+ ],
+ "sources": [
+  {
+   "label": "ICIR Nigeria",
+   "url": "https://www.icirnigeria.org/police-arrest-suspect-behind-fake-tinubu-ai-audio-says-presidency/",
+   "archive_url": "https://web.archive.org/web/202606/https://www.icirnigeria.org/police-arrest-suspect-behind-fake-tinubu-ai-audio-says-presidency/"
+  },
+  {
+   "label": "Premium Times",
+   "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/885129-vdm-bayo-onanuga-confirms-arrest-of-mastermind-behind-ai-generated-tinubu-voice-notes.html",
+   "archive_url": "https://web.archive.org/web/202606/https://www.premiumtimesng.com/entertainment/naija-fashion/885129-vdm-bayo-onanuga-confirms-arrest-of-mastermind-behind-ai-generated-tinubu-voice-notes.html"
+  },
+  {
+   "label": "TRT Afrika",
+   "url": "https://trtafrika.com/english/article/c5cae85cc4ef",
+   "archive_url": "https://web.archive.org/web/202606/https://trtafrika.com/english/article/c5cae85cc4ef"
+  },
+  {
+   "label": "OECD AI Incidents Monitor",
+   "url": "https://oecd.ai/en/incidents/2026-06-04-886c",
+   "archive_url": "https://web.archive.org/web/202606/https://oecd.ai/en/incidents/2026-06-04-886c"
+  },
+  {
+   "label": "Sahara Reporters (release, July 2026)",
+   "url": "https://saharareporters.com/2026/07/13/man-accused-cloning-tinubus-voice-regains-freedom-after-months-detention-police-file",
+   "archive_url": "https://web.archive.org/web/202606/https://saharareporters.com/2026/07/13/man-accused-cloning-tinubus-voice-regains-freedom-after-months-detention-police-file"
+  },
+  {
+   "label": "TheNigeriaLawyer (role disputed)",
+   "url": "https://thenigerialawyer.com/release-him-femi-unfiltered-hires-lawyers-for-man-arrested-over-ai-generated-tinubu-audio-says-he-didnt-create-the-ai-file/",
+   "archive_url": "https://web.archive.org/web/202606/https://thenigerialawyer.com/release-him-femi-unfiltered-hires-lawyers-for-man-arrested-over-ai-generated-tinubu-audio-says-he-didnt-create-the-ai-file/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

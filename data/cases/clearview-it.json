@@ -1,0 +1,57 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "clearview-it",
+ "url": "https://aftercase.io/case/clearview-it/",
+ "title": "Italy fines Clearview AI €20m",
+ "headline": "€20m fine",
+ "date": "2022-03",
+ "year": 2022,
+ "category": "Fines & lawsuits",
+ "kind": "Regulatory fine",
+ "sector": "Surveillance / facial recognition",
+ "region": "Italy / EU",
+ "country": "Italy",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Fine by Italy's data protection authority (Garante)"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "GDPR already applied. Since Feb 2025 the EU also bans building face databases by untargeted scraping.",
+  "industry": "Surveillance & biometrics",
+  "eu_ai_act_areas": [
+   "ban"
+  ]
+ },
+ "cost": {
+  "usd_millions": 21.6,
+  "type": "fine",
+  "as_reported": "€20m"
+ },
+ "proceedings": [
+  {
+   "name": "Decision of Italy's data protection authority (Garante) against Clearview AI",
+   "stage": "Decided: €20m fine, processing ban and erasure order",
+   "date": "2022-02-10"
+  }
+ ],
+ "sources": [
+  {
+   "label": "EDPB",
+   "url": "https://www.edpb.europa.eu/news/national-news/2022/facial-recognition-italian-sa-fines-clearview-ai-eur-20-million_en",
+   "archive_url": "https://web.archive.org/web/202203/https://www.edpb.europa.eu/news/national-news/2022/facial-recognition-italian-sa-fines-clearview-ai-eur-20-million_en"
+  },
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/?p=2281973",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

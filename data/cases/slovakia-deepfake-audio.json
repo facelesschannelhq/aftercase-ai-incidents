@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "slovakia-deepfake-audio",
+ "url": "https://aftercase.io/case/slovakia-deepfake-audio/",
+ "title": "Deepfake 'vote-rigging' audio two days before Slovakia's election",
+ "headline": "A fake call, during the pre-election silence",
+ "date": "2023-09",
+ "year": 2023,
+ "category": "Deepfakes & voice clones",
+ "kind": "Election deepfake",
+ "sector": "Elections / media",
+ "region": "Slovakia",
+ "country": "Slovakia",
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Debunked by fact-checkers and the people depicted"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Since Aug 2026 EU law requires disclosing deepfakes, but labelling doesn't reach anonymous fakers.",
+  "industry": "Elections & politics",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "WIRED, via AI Incident Database #573",
+   "url": "https://incidentdatabase.ai/cite/573/",
+   "archive_url": "https://web.archive.org/web/202309/https://incidentdatabase.ai/cite/573/"
+  },
+  {
+   "label": "IPI",
+   "url": "https://ipi.media/slovakia-deepfake-audio-of-dennik-n-journalist-offers-worrying-example-of-ai-abuse/",
+   "archive_url": "https://web.archive.org/web/202309/https://ipi.media/slovakia-deepfake-audio-of-dennik-n-journalist-offers-worrying-example-of-ai-abuse/"
+  },
+  {
+   "label": "Harvard Misinformation Review",
+   "url": "https://misinforeview.hks.harvard.edu/article/beyond-the-deepfake-hype-ai-democracy-and-the-slovak-case/",
+   "archive_url": "https://web.archive.org/web/202309/https://misinforeview.hks.harvard.edu/article/beyond-the-deepfake-hype-ai-democracy-and-the-slovak-case/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

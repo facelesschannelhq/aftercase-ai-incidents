@@ -1,0 +1,45 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "salesloft-drift",
+ "url": "https://aftercase.io/case/salesloft-drift/",
+ "title": "Salesloft Drift AI chat agent tokens used to raid Salesforce",
+ "headline": "700+ organisations",
+ "date": "2025-08",
+ "year": 2025,
+ "category": "Supply chain & vendors",
+ "kind": "AI vendor supply chain",
+ "sector": "SaaS",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Google Threat Intelligence report; Salesloft and Salesforce actions"
+ },
+ "rulebook": {
+  "verdict": "Not covered yet",
+  "note": "Breach rules apply after the fact, but no framework yet covers how AI agents' access keys should be issued, limited and revoked.",
+  "industry": "Software & developer tools",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Google Threat Intelligence",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en",
+   "archive_url": null
+  },
+  {
+   "label": "SC Media",
+   "url": "https://www.scworld.com/news/salesloft-drift-supply-chain-attack-originated-from-compromised-github-account",
+   "archive_url": "https://web.archive.org/web/202508/https://www.scworld.com/news/salesloft-drift-supply-chain-attack-originated-from-compromised-github-account"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

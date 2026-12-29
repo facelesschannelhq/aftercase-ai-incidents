@@ -1,0 +1,58 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "ghana-mahama-deepfake",
+ "url": "https://aftercase.io/case/ghana-mahama-deepfake/",
+ "title": "Ghana police arrest 11 over deepfake videos of President Mahama",
+ "headline": "The president 'spoke' to citizens. He hadn't",
+ "date": "2026-05",
+ "year": 2026,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake fraud",
+ "sector": "Government / consumer fraud",
+ "region": "Ghana",
+ "country": "Ghana",
+ "africa_lens": true,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "Police arrests; no court outcome reported"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Police acted under existing law. AI rules on labelling don't reach the people who made the videos.",
+  "industry": "Consumer scams",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Criminal case brought by the Ghana Police Service's Cyber Vetting and Enforcement Team",
+   "stage": "Suspects arraigned; nine remanded, two on bail; no verdict reported",
+   "date": "2026-05-06"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Graphic Online",
+   "url": "https://www.graphic.com.gh/news/general-news/11-people-arrested-for-using-deepfake-ai-generated-video-to-impersonate-president-mahama.html",
+   "archive_url": "https://web.archive.org/web/202605/https://www.graphic.com.gh/news/general-news/11-people-arrested-for-using-deepfake-ai-generated-video-to-impersonate-president-mahama.html"
+  },
+  {
+   "label": "Ghana News Agency",
+   "url": "https://gna.org.gh/2026/05/eleven-arrested-for-allegedly-impersonating-president-john-mahama/",
+   "archive_url": "https://web.archive.org/web/202605/https://gna.org.gh/2026/05/eleven-arrested-for-allegedly-impersonating-president-john-mahama/"
+  },
+  {
+   "label": "Graphic Online: BoG and SEC warning",
+   "url": "https://www.graphic.com.gh/news/general-news/bog-sec-warn-against-fake-mahama-video-promoting-crypto-scam.html",
+   "archive_url": "https://web.archive.org/web/202605/https://www.graphic.com.gh/news/general-news/bog-sec-warn-against-fake-mahama-video-promoting-crypto-scam.html"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

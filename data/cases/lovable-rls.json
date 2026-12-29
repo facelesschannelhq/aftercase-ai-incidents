@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "lovable-rls",
+ "url": "https://aftercase.io/case/lovable-rls/",
+ "title": "Lovable-built apps exposed through missing row-level security",
+ "headline": "170 apps exposed",
+ "date": "2025-03",
+ "year": 2025,
+ "category": "Data leaks",
+ "kind": "Vibe-coding exposure",
+ "sector": "Software / no-code",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Listed in the US National Vulnerability Database"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Security and data protection rules already required access controls on stored data.",
+  "industry": "Software & developer tools",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-48757",
+   "archive_url": "https://web.archive.org/web/202503/https://nvd.nist.gov/vuln/detail/CVE-2025-48757"
+  },
+  {
+   "label": "Superblocks",
+   "url": "https://www.superblocks.com/blog/lovable-vulnerabilities",
+   "archive_url": "https://web.archive.org/web/202503/https://www.superblocks.com/blog/lovable-vulnerabilities"
+  },
+  {
+   "label": "Debian security tracker",
+   "url": "https://security-tracker.debian.org/tracker/CVE-2025-48757",
+   "archive_url": "https://web.archive.org/web/202503/https://security-tracker.debian.org/tracker/CVE-2025-48757"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

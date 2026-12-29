@@ -1,0 +1,62 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "detroit-williams",
+ "url": "https://aftercase.io/case/detroit-williams/",
+ "title": "Detroit settles Robert Williams' facial-recognition wrongful arrest",
+ "headline": "A false match, an arrest in front of his daughters",
+ "date": "2024-06",
+ "year": 2024,
+ "category": "Bias & discrimination",
+ "kind": "Bias",
+ "sector": "Policing",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Settlement with court-enforceable policy changes"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Constitutional and civil-rights law already applied; the settlement added binding police rules on facial recognition.",
+  "industry": "Government & public services",
+  "eu_ai_act_areas": [
+   "high-risk"
+  ]
+ },
+ "cost": {
+  "usd_millions": 0.3,
+  "type": "settlement",
+  "as_reported": "US$300,000"
+ },
+ "proceedings": [
+  {
+   "name": "Williams v. City of Detroit, US District Court for the Eastern District of Michigan",
+   "stage": "Settled: $300,000 and court-enforceable police rules on facial recognition",
+   "date": "2024-06-28"
+  }
+ ],
+ "sources": [
+  {
+   "label": "ACLU",
+   "url": "https://aclu.org/press-releases/civil-rights-advocates-achieve-the-nations-strongest-police-department-policy-on-facial-recognition-technology",
+   "archive_url": "https://web.archive.org/web/202406/https://aclu.org/press-releases/civil-rights-advocates-achieve-the-nations-strongest-police-department-policy-on-facial-recognition-technology"
+  },
+  {
+   "label": "CBS News Detroit",
+   "url": "https://www.cbsnews.com/detroit/news/detroit-will-300000-to-man-wrongly-accused-of-theft",
+   "archive_url": "https://web.archive.org/web/202406/https://www.cbsnews.com/detroit/news/detroit-will-300000-to-man-wrongly-accused-of-theft"
+  },
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2024/06/29/detroit-police-department-agrees-to-new-rules-around-facial-recognition-tech",
+   "archive_url": "https://web.archive.org/web/202406/https://techcrunch.com/2024/06/29/detroit-police-department-agrees-to-new-rules-around-facial-recognition-tech"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

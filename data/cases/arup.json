@@ -1,0 +1,56 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "arup",
+ "url": "https://aftercase.io/case/arup/",
+ "title": "Arup deepfake video-call fraud",
+ "headline": "US$25.6m stolen",
+ "date": "2024-01",
+ "year": 2024,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake fraud",
+ "sector": "Engineering",
+ "region": "Hong Kong / UK",
+ "country": "Hong Kong",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Hong Kong police statement; Arup confirmed it was the target"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Fraud law covers the crime, but no framework requires the payment checks that would stop a deepfake video call.",
+  "industry": "Corporate payments",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": {
+  "usd_millions": 25.6,
+  "type": "stolen",
+  "as_reported": "HK$200m (about US$25.6m)"
+ },
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "South China Morning Post",
+   "url": "https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe",
+   "archive_url": "https://web.archive.org/web/202401/https://scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe"
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/software/2024/02/05/deepfake-cfo-tricks-hong-kong-biz-out-of-25-million/1555601",
+   "archive_url": "https://web.archive.org/web/202401/https://www.theregister.com/software/2024/02/05/deepfake-cfo-tricks-hong-kong-biz-out-of-25-million/1555601"
+  },
+  {
+   "label": "Construction Dive",
+   "url": "https://www.constructiondive.com/news/scammers-siphon-25m-engineering-firm-arup-deepfake-cfo-ai/716843/",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

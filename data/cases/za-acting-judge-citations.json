@@ -1,0 +1,58 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "za-acting-judge-citations",
+ "url": "https://aftercase.io/case/za-acting-judge-citations/",
+ "title": "Acting judge's ruling found to contain 11 fictitious or wrong citations",
+ "headline": "This time the errors were in the judgment",
+ "date": "2026-07",
+ "year": 2026,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Legal / courts",
+ "region": "South Africa",
+ "country": "South Africa",
+ "africa_lens": true,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Gauteng High Court Full Bench judgment, with a concurring judgment"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "The duty to verify authorities long predates AI. In the EU, AI used by judges to research the law is a high-risk area, from Dec 2027.",
+  "industry": "Legal & courts",
+  "eu_ai_act_areas": [
+   "high-risk"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Appeal before a Full Bench of the Gauteng High Court, Johannesburg",
+   "stage": "Decided: appeal dismissed and the acting judge's order upheld; in a separate concurring judgment, one of the three judges forwarded the judgment to the Legal Practice Council (no finding made)",
+   "date": "2026-07-31"
+  }
+ ],
+ "sources": [
+  {
+   "label": "News24",
+   "url": "https://news24.com/business/acting-judge-told-to-explain-possible-ai-hallucinations-in-judgment-20260804-0847",
+   "archive_url": "https://web.archive.org/web/202607/https://news24.com/business/acting-judge-told-to-explain-possible-ai-hallucinations-in-judgment-20260804-0847"
+  },
+  {
+   "label": "Cliffe Dekker Hofmeyr",
+   "url": "https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/South-Africa/Knowledge-Management/Knowledge-Management-alert-11-august-When-AI-hallucinations-reach-the-bench-South-Africa-confronts-AI-in-the-courtroom",
+   "archive_url": null
+  },
+  {
+   "label": "allAfrica",
+   "url": "https://allafrica.com/stories/202608040460.html",
+   "archive_url": "https://web.archive.org/web/202607/https://allafrica.com/stories/202608040460.html"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

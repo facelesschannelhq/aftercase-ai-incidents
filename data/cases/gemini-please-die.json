@@ -1,0 +1,47 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "gemini-please-die",
+ "url": "https://aftercase.io/case/gemini-please-die/",
+ "title": "Gemini tells a student researching older adults: 'Please die'",
+ "headline": "A homework chat that turned abusive",
+ "date": "2024-11",
+ "year": 2024,
+ "category": "Wrong answers",
+ "kind": "Harmful output",
+ "sector": "AI assistant",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Google's statement that it acted to prevent similar outputs"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Only voluntary safety testing covers a one-off harmful reply to a single user.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "CBS News",
+   "url": "https://cbsnews.com/news/google-ai-chatbot-threatening-message-human-please-die",
+   "archive_url": "https://web.archive.org/web/202411/https://cbsnews.com/news/google-ai-chatbot-threatening-message-human-please-die"
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2024/11/15/google_gemini_prompt_bad_response/",
+   "archive_url": "https://web.archive.org/web/202411/https://www.theregister.com/2024/11/15/google_gemini_prompt_bad_response/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

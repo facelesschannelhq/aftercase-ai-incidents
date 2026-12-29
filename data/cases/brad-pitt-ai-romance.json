@@ -1,0 +1,56 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "brad-pitt-ai-romance",
+ "url": "https://aftercase.io/case/brad-pitt-ai-romance/",
+ "title": "AI 'Brad Pitt' romance scam costs a French woman €830,000",
+ "headline": "Hospital-bed selfies of a star who never wrote to her",
+ "date": "2025-01",
+ "year": 2025,
+ "category": "Deepfakes & voice clones",
+ "kind": "Synthetic images in a scam",
+ "sector": "Consumers / romance fraud",
+ "region": "France",
+ "country": "France",
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "The victim's own account on TF1, reported widely"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Fraud law covers the crime, but no AI rule reaches scammers using fake images in private messages.",
+  "industry": "Consumer scams",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": {
+  "usd_millions": 0.896,
+  "type": "stolen",
+  "as_reported": "€830,000 (about US$896,000)"
+ },
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Euronews",
+   "url": "https://www.euronews.com/2025/01/15/viral-scam-french-woman-duped-by-ai-brad-pitt-love-scheme-faces-cyberbullying",
+   "archive_url": "https://web.archive.org/web/202501/https://www.euronews.com/2025/01/15/viral-scam-french-woman-duped-by-ai-brad-pitt-love-scheme-faces-cyberbullying"
+  },
+  {
+   "label": "Fortune",
+   "url": "https://fortune.com/2025/01/16/brad-pitt-ai-scam-fake-relationship-french-woman",
+   "archive_url": "https://web.archive.org/web/202501/https://fortune.com/2025/01/16/brad-pitt-ai-scam-fake-relationship-french-woman"
+  },
+  {
+   "label": "Yahoo / NY Post: TF1 pulls interview",
+   "url": "https://www.yahoo.com/news/mockery-woman-conned-855k-ai-054241405.html",
+   "archive_url": "https://web.archive.org/web/202501/https://www.yahoo.com/news/mockery-woman-conned-855k-ai-054241405.html"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

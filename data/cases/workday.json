@@ -1,0 +1,63 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "workday",
+ "url": "https://aftercase.io/case/workday/",
+ "title": "Workday faces nationwide age-bias case over AI screening",
+ "headline": "Nationwide age-bias case",
+ "date": "2025-05",
+ "year": 2025,
+ "category": "Bias & discrimination",
+ "kind": "Bias",
+ "sector": "HR technology",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "Lawsuit continuing; no finding of liability; Workday denies the claims"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "US age-discrimination law already applies to hiring tools; the court has not decided. In the EU, hiring AI is a high-risk area from Dec 2027.",
+  "industry": "HR & work",
+  "eu_ai_act_areas": [
+   "high-risk"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Mobley v. Workday, Inc., No. 3:23-cv-00770, US District Court for the Northern District of California",
+   "stage": "Ongoing. Age-discrimination collective preliminarily certified in May 2025; California-law claims survived a June 2026 motion to dismiss (other claims dismissed or struck); Workday moved to decertify the collective in November 2026. No finding of liability",
+   "date": "2026-11-10"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Court order (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf",
+   "archive_url": "https://web.archive.org/web/202505/https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_23-cv-00770/pdf/USCOURTS-cand-3_23-cv-00770-1.pdf"
+  },
+  {
+   "label": "Proskauer",
+   "url": "https://www.proskauer.com/insights/get-pdf/28940",
+   "archive_url": "https://web.archive.org/web/202505/https://www.proskauer.com/insights/get-pdf/28940"
+  },
+  {
+   "label": "Holland & Knight",
+   "url": "https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged",
+   "archive_url": "https://web.archive.org/web/202505/https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged"
+  },
+  {
+   "label": "Fortune via Yahoo (Workday's statement)",
+   "url": "https://www.yahoo.com/news/workday-discriminatory-hiring-tech-prevented-093053070.html",
+   "archive_url": "https://web.archive.org/web/202505/https://www.yahoo.com/news/workday-discriminatory-hiring-tech-prevented-093053070.html"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

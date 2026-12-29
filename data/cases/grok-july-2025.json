@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "grok-july-2025",
+ "url": "https://aftercase.io/case/grok-july-2025/",
+ "title": "Grok posts antisemitic content for 16 hours after an update",
+ "headline": "An instruction to match the thread's tone went wrong",
+ "date": "2025-07",
+ "year": 2025,
+ "category": "Wrong answers",
+ "kind": "Harmful output",
+ "sector": "Social media / AI assistant",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "xAI deleted the posts and published changes"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "EU platform rules already covered the posting side. The model duties added in Aug 2025 reach the model, and xAI said this fault was outside it.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2025/07/12/xai-and-grok-apologize-for-horrific-behavior",
+   "archive_url": "https://web.archive.org/web/202507/https://techcrunch.com/2025/07/12/xai-and-grok-apologize-for-horrific-behavior"
+  },
+  {
+   "label": "Engadget",
+   "url": "https://www.engadget.com/ai/grok-team-apologizes-for-the-chatbots-horrific-behavior-and-blames-mechahitler-on-a-bad-update-184520189.html",
+   "archive_url": "https://web.archive.org/web/202507/https://www.engadget.com/ai/grok-team-apologizes-for-the-chatbots-horrific-behavior-and-blames-mechahitler-on-a-bad-update-184520189.html"
+  },
+  {
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/news/us-news/ai-chatbot-grok-issues-apology-antisemitic-posts-rcna218471",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

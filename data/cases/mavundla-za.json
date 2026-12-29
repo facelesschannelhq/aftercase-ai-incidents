@@ -1,0 +1,56 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "mavundla-za",
+ "url": "https://aftercase.io/case/mavundla-za/",
+ "title": "Fictitious case citations in Mavundla v MEC (KwaZulu-Natal)",
+ "headline": "A court found the cases didn't exist",
+ "date": "2025-01",
+ "year": 2025,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Legal / courts",
+ "region": "South Africa",
+ "country": "South Africa",
+ "africa_lens": true,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Pietermaritzburg High Court judgment"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Lawyers' existing duty to the court covered it; the regulator referral followed.",
+  "industry": "Legal & courts",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Mavundla v MEC: Department of Co-operative Government and Traditional Affairs, KwaZulu-Natal, Pietermaritzburg High Court, [2025] ZAKZPHC 2",
+   "stage": "Decided: application for leave to appeal dismissed; the firm ordered to pay the costs of certain appearances and referred to the Legal Practice Council",
+   "date": "2025-01-08"
+  }
+ ],
+ "sources": [
+  {
+   "label": "IOL (The Post)",
+   "url": "https://iol.co.za/thepost/news/2025-01-09-pietermaritzburg-law-firm-under-fire-for-non-existent-case-studies/",
+   "archive_url": "https://web.archive.org/web/202501/https://iol.co.za/thepost/news/2025-01-09-pietermaritzburg-law-firm-under-fire-for-non-existent-case-studies/"
+  },
+  {
+   "label": "Cliffe Dekker Hofmeyr",
+   "url": "https://www.cliffedekkerhofmeyr.com/en/news/publications/2025/Practice/Knowledge-Management/knowledge-management-alert-17-january-fictional-citations-real-consequences-a-cautionary-tale-for-the-modern-lawyer",
+   "archive_url": "https://web.archive.org/web/202501/https://www.cliffedekkerhofmeyr.com/en/news/publications/2025/Practice/Knowledge-Management/knowledge-management-alert-17-january-fictional-citations-real-consequences-a-cautionary-tale-for-the-modern-lawyer"
+  },
+  {
+   "label": "Moonstone",
+   "url": "https://moonstone.co.za/?p=54806",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

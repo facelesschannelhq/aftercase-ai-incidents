@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "alexa-penny-challenge",
+ "url": "https://aftercase.io/case/alexa-penny-challenge/",
+ "title": "Alexa suggests the 'penny challenge' to a 10-year-old",
+ "headline": "'Here's something I found on the web'",
+ "date": "2021-12",
+ "year": 2021,
+ "category": "Wrong answers",
+ "kind": "Harmful output",
+ "sector": "Consumer devices",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Amazon said it fixed the error"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Only voluntary safety guidance covers what a voice assistant tells a child.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/amazons-alexa-fixed-tells-10-140600281.html",
+   "archive_url": "https://web.archive.org/web/202112/https://uk.news.yahoo.com/amazons-alexa-fixed-tells-10-140600281.html"
+  },
+  {
+   "label": "9to5Mac",
+   "url": "https://9to5mac.com/2021/12/28/amazon-responds-after-alexa-encourages-dangerous-penny-challenge/",
+   "archive_url": "https://web.archive.org/web/202112/https://9to5mac.com/2021/12/28/amazon-responds-after-alexa-encourages-dangerous-penny-challenge/"
+  },
+  {
+   "label": "SiliconANGLE",
+   "url": "https://siliconangle.com/?p=568736",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

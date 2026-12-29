@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "meta-ai-discover",
+ "url": "https://aftercase.io/case/meta-ai-discover/",
+ "title": "Meta AI app's Discover feed shows chats users didn't mean to share",
+ "headline": "'Share' meant 'publish to everyone'",
+ "date": "2025-06",
+ "year": 2025,
+ "category": "Data leaks",
+ "kind": "Data exposure by design",
+ "sector": "AI assistant / social media",
+ "region": "United States / global",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Reported by Malwarebytes, Engadget and others"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Data protection law already required privacy by default; 'Share' meant 'publish to everyone'.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Malwarebytes",
+   "url": "https://www.malwarebytes.com/blog/news/2025/06/your-meta-ai-chats-might-be-public-and-its-not-a-bug",
+   "archive_url": "https://web.archive.org/web/202506/https://www.malwarebytes.com/blog/news/2025/06/your-meta-ai-chats-might-be-public-and-its-not-a-bug"
+  },
+  {
+   "label": "Engadget",
+   "url": "https://www.engadget.com/social-media/meta-warns-users-to-avoid-sharing-personal-or-sensitive-information-in-its-ai-app-233900625.html",
+   "archive_url": "https://web.archive.org/web/202506/https://www.engadget.com/social-media/meta-warns-users-to-avoid-sharing-personal-or-sensitive-information-in-its-ai-app-233900625.html"
+  },
+  {
+   "label": "Thurrott",
+   "url": "https://www.thurrott.com/?p=322217",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

@@ -1,0 +1,62 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "clearview-nl",
+ "url": "https://aftercase.io/case/clearview-nl/",
+ "title": "Clearview AI fined €30.5m in the Netherlands",
+ "headline": "€30.5m fine",
+ "date": "2024-09",
+ "year": 2024,
+ "category": "Fines & lawsuits",
+ "kind": "Regulatory fine",
+ "sector": "Surveillance / facial recognition",
+ "region": "Netherlands / EU",
+ "country": "Netherlands",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Fine by the Dutch data protection authority"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "GDPR already applied. Since Feb 2025 the EU also bans building face databases by untargeted scraping.",
+  "industry": "Surveillance & biometrics",
+  "eu_ai_act_areas": [
+   "ban"
+  ]
+ },
+ "cost": {
+  "usd_millions": 32.94,
+  "type": "fine",
+  "as_reported": "€30.5m"
+ },
+ "proceedings": [
+  {
+   "name": "Decision of the Dutch Data Protection Authority (Autoriteit Persoonsgegevens)",
+   "stage": "Decided: €30.5m fine and orders; not appealed",
+   "date": "2024-05-16"
+  }
+ ],
+ "sources": [
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2024/09/03/clearview-ai-hit-with-its-largest-gdpr-fine-yet-as-dutch-regulator-considers-holding-execs-personally-liable",
+   "archive_url": "https://web.archive.org/web/202409/https://techcrunch.com/2024/09/03/clearview-ai-hit-with-its-largest-gdpr-fine-yet-as-dutch-regulator-considers-holding-execs-personally-liable"
+  },
+  {
+   "label": "EDPB",
+   "url": "https://www.edpb.europa.eu/news/national-news/2024/dutch-supervisory-authority-imposes-fine-clearview-because-illegal-data_fr",
+   "archive_url": "https://web.archive.org/web/202409/https://www.edpb.europa.eu/news/national-news/2024/dutch-supervisory-authority-imposes-fine-clearview-because-illegal-data_fr"
+  },
+  {
+   "label": "Fortune / AFP",
+   "url": "https://fortune.com/europe/2024/09/03/facial-recognition-clearview-fined-30-5-million-banned-invasive-ai-the-netherlands/",
+   "archive_url": "https://web.archive.org/web/202409/https://fortune.com/europe/2024/09/03/facial-recognition-clearview-fined-30-5-million-banned-invasive-ai-the-netherlands/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

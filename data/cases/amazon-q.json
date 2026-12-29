@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "amazon-q",
+ "url": "https://aftercase.io/case/amazon-q/",
+ "title": "Wiper prompt shipped inside Amazon's AI coding extension",
+ "headline": "Wiper prompt shipped in v1.84",
+ "date": "2025-07",
+ "year": 2025,
+ "category": "Supply chain & vendors",
+ "kind": "AI supply chain",
+ "sector": "Developer tools",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "AWS security bulletin"
+ },
+ "rulebook": {
+  "verdict": "Not covered yet",
+  "note": "No framework yet covers prompts that tell an AI coding tool to delete files; software supply-chain rules don't name them.",
+  "industry": "Software & developer tools",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "AWS security bulletin",
+   "url": "https://aws.amazon.com/security/security-bulletins/AWS-2025-015/",
+   "archive_url": "https://web.archive.org/web/202507/https://aws.amazon.com/security/security-bulletins/AWS-2025-015/"
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2025/07/24/amazon_q_ai_prompt/",
+   "archive_url": "https://web.archive.org/web/202507/https://www.theregister.com/2025/07/24/amazon_q_ai_prompt/"
+  },
+  {
+   "label": "SC Media",
+   "url": "https://scworld.com/news/amazon-q-extension-for-vs-code-reportedly-injected-with-wiper-prompt",
+   "archive_url": "https://web.archive.org/web/202507/https://scworld.com/news/amazon-q-extension-for-vs-code-reportedly-injected-with-wiper-prompt"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

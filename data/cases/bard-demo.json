@@ -1,0 +1,45 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "bard-demo",
+ "url": "https://aftercase.io/case/bard-demo/",
+ "title": "Bard's first demo error and a $100bn market slide",
+ "headline": "$100bn market value lost",
+ "date": "2023-02",
+ "year": 2023,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Technology",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Google's statement on testing"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "No rule covers checking a launch demo; markets punished the error, not regulators.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "NPR",
+   "url": "https://www.npr.org/2023/02/09/1155650909/google-chatbot--error-bard-shares",
+   "archive_url": "https://web.archive.org/web/202302/https://www.npr.org/2023/02/09/1155650909/google-chatbot--error-bard-shares"
+  },
+  {
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2023/2/8/google-shares-tank-8-as-ai-chatbot-bard-flubs-answer-in-ad",
+   "archive_url": "https://web.archive.org/web/202302/https://www.aljazeera.com/economy/2023/2/8/google-shares-tank-8-as-ai-chatbot-bard-flubs-answer-in-ad"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

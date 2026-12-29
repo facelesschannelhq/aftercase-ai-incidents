@@ -1,0 +1,65 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "saferent-settlement",
+ "url": "https://aftercase.io/case/saferent-settlement/",
+ "title": "SafeRent settles tenant-screening suit over voucher holders",
+ "headline": "A score that didn't count the voucher",
+ "date": "2024-11",
+ "year": 2024,
+ "category": "Bias & discrimination",
+ "kind": "Bias",
+ "sector": "Housing",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Court-approved settlement, with no admission of fault"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "The US Fair Housing Act already covered tenant screening; the settlement came under it.",
+  "industry": "Housing & real estate",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 2.3,
+  "type": "settlement",
+  "as_reported": "about US$2.3m"
+ },
+ "proceedings": [
+  {
+   "name": "Class action against SafeRent Solutions, US District Court for the District of Massachusetts",
+   "stage": "Settled: about $2.3m, final approval, no admission of fault",
+   "date": "2024-11-20"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Fortune / AP",
+   "url": "https://fortune.com/2024/11/21/renter-scoring-saferent-million-settle-case-algorithm-discriminating-race-income/",
+   "archive_url": "https://web.archive.org/web/202411/https://fortune.com/2024/11/21/renter-scoring-saferent-million-settle-case-algorithm-discriminating-race-income/"
+  },
+  {
+   "label": "Cohen Milstein (via The Verge)",
+   "url": "https://www.cohenmilstein.com/ai-landlord-screening-tool-will-stop-scoring-low-income-tenants-after-discrimination-suit/",
+   "archive_url": "https://web.archive.org/web/202411/https://www.cohenmilstein.com/ai-landlord-screening-tool-will-stop-scoring-low-income-tenants-after-discrimination-suit/"
+  },
+  {
+   "label": "ABC News",
+   "url": "https://abcnews.go.com/US/wireStory/class-action-lawsuit-ai-related-discrimination-reaches-final-116075869",
+   "archive_url": "https://web.archive.org/web/202411/https://abcnews.go.com/US/wireStory/class-action-lawsuit-ai-related-discrimination-reaches-final-116075869"
+  },
+  {
+   "label": "ABC News / AP (no admission of fault)",
+   "url": "https://abcnews.go.com/US/wireStory/class-action-lawsuit-ai-related-discrimination-reaches-final-116075869",
+   "archive_url": "https://web.archive.org/web/202411/https://abcnews.go.com/US/wireStory/class-action-lawsuit-ai-related-discrimination-reaches-final-116075869"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

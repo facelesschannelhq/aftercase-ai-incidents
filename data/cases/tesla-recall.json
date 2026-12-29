@@ -1,0 +1,56 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "tesla-recall",
+ "url": "https://aftercase.io/case/tesla-recall/",
+ "title": "Tesla recalls over 2 million cars over Autopilot driver monitoring",
+ "headline": "2M+ cars recalled",
+ "date": "2023-12",
+ "year": 2023,
+ "category": "Self-driving & autonomy",
+ "kind": "Autonomous system failure",
+ "sector": "Automotive",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Recall filed with NHTSA; Tesla disagreed with the analysis"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Vehicle safety law already covered driver monitoring; the recall and the open review worked as designed.",
+  "industry": "Transport & vehicles",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "NHTSA Engineering Analysis EA22002",
+   "stage": "Closed with Tesla's recall 23V838",
+   "date": "2024-04-25"
+  },
+  {
+   "name": "NHTSA Recall Query RQ24009",
+   "stage": "Open: assessing whether the recall remedy is adequate",
+   "date": "2024-04-25"
+  }
+ ],
+ "sources": [
+  {
+   "label": "NPR / AP",
+   "url": "https://www.npr.org/2023/12/13/1219008292/tesla-recall-2-million-autopilot",
+   "archive_url": "https://web.archive.org/web/202312/https://www.npr.org/2023/12/13/1219008292/tesla-recall-2-million-autopilot"
+  },
+  {
+   "label": "PBS NewsHour / AP",
+   "url": "https://www.pbs.org/newshour/nation/tesla-recalls-nearly-all-u-s-vehicles-to-fix-system-that-monitors-drivers-using-autopilot-after-investigation-into-deadly-crashes",
+   "archive_url": "https://web.archive.org/web/202312/https://www.pbs.org/newshour/nation/tesla-recalls-nearly-all-u-s-vehicles-to-fix-system-that-monitors-drivers-using-autopilot-after-investigation-into-deadly-crashes"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

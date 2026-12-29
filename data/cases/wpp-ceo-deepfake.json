@@ -1,0 +1,47 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "wpp-ceo-deepfake",
+ "url": "https://aftercase.io/case/wpp-ceo-deepfake/",
+ "title": "Deepfake 'Mark Read' meeting targets a WPP agency leader",
+ "headline": "A Teams meeting with a boss who wasn't there",
+ "date": "2024-05",
+ "year": 2024,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake fraud (attempted)",
+ "sector": "Advertising",
+ "region": "United Kingdom",
+ "country": "United Kingdom",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "WPP's chief executive's warning to staff"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "The attempt failed because staff were alert, not because any rule required a check.",
+  "industry": "Corporate payments",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Campaign Asia (citing The Guardian)",
+   "url": "https://campaignasia.com/article/wpp-chief-exec-mark-read-targeted-by-deepfake-scammers/495954",
+   "archive_url": "https://web.archive.org/web/202405/https://campaignasia.com/article/wpp-chief-exec-mark-read-targeted-by-deepfake-scammers/495954"
+  },
+  {
+   "label": "Marketing Beat",
+   "url": "https://www.marketing-beat.co.uk/2024/05/13/mark-read-deepfake-wpp-ai/",
+   "archive_url": "https://web.archive.org/web/202405/https://www.marketing-beat.co.uk/2024/05/13/mark-read-deepfake-wpp-ai/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

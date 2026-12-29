@@ -1,0 +1,39 @@
+{
+ "name": "Aftercase AI incident case files",
+ "license": "CC-BY-4.0",
+ "about": "One entry per version, newest last. content_sha256 is the SHA-256 of that version's file as first released. entry_sha256 is the SHA-256 of {version, cases, sources, content_sha256, previous_entry_sha256}, so each entry seals the one before it. If a case is later withdrawn, it is removed from past files too; those files then no longer match their first fingerprint, and file_matches_fingerprint says so.",
+ "versions": [
+  {
+   "version": "2026-12-25",
+   "cases": 100,
+   "sources": 285,
+   "file": "https://aftercase.io/data/versions/2026-12-25/aftercase-cases.json",
+   "content_sha256": "deac62f07eda5d9b697eba8079866f4ab86e46cfa3d6b2b5b55a605742a9b2d4",
+   "file_matches_fingerprint": true,
+   "previous_entry_sha256": null,
+   "entry_sha256": "2b13173d28b93324f5bdb3caffc932ae172985164537877b3f130f215940a91b",
+   "added": [],
+   "added_count": 100,
+   "changed": [],
+   "withdrawn": []
+  },
+  {
+   "version": "2026-12-28",
+   "cases": 103,
+   "sources": 294,
+   "file": "https://aftercase.io/data/versions/2026-12-28/aftercase-cases.json",
+   "content_sha256": "3e45bfb929de3be5ddac3228b0e0004cb9ea1fa74dfea264020012509bc5738b",
+   "file_matches_fingerprint": true,
+   "previous_entry_sha256": "2b13173d28b93324f5bdb3caffc932ae172985164537877b3f130f215940a91b",
+   "entry_sha256": "a1ca1a537adfcb3a4a16754902f60b37b794ad00e5564759d95e1a143ea09995",
+   "added": [
+    "google-gemini-kids-ftc",
+    "meerut-tendulkar-deepfake",
+    "carney-deepfake-ads-quebec"
+   ],
+   "added_count": 3,
+   "changed": [],
+   "withdrawn": []
+  }
+ ]
+}

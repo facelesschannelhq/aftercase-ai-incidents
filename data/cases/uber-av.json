@@ -1,0 +1,66 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "uber-av",
+ "url": "https://aftercase.io/case/uber-av/",
+ "title": "Self-driving Uber kills pedestrian in Tempe",
+ "headline": "1 death",
+ "date": "2018-03",
+ "year": 2018,
+ "category": "Self-driving & autonomy",
+ "kind": "Autonomous system failure",
+ "sector": "Transport",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "NTSB investigation and the safety driver's plea"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Road-safety and criminal law already applied; the safety driver pleaded guilty.",
+  "industry": "Transport & vehicles",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "NTSB investigation",
+   "stage": "Final report adopted",
+   "date": "2019-11-19"
+  },
+  {
+   "name": "Criminal case against the safety driver, Maricopa County Superior Court, Arizona",
+   "stage": "Decided: guilty plea to endangerment; three years' supervised probation",
+   "date": "2023-07-28"
+  }
+ ],
+ "sources": [
+  {
+   "label": "NPR",
+   "url": "https://www.npr.org/2019/11/07/777438412/feds-say-self-driving-uber-suv-did-not-recognize-jaywalking-pedestrian-in-fatal-crash",
+   "archive_url": null
+  },
+  {
+   "label": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/ntsb-investigation-into-deadly-uber-selfdriving-car-crash-reveals-lax-attitude-toward-safety",
+   "archive_url": "https://web.archive.org/web/201803/https://spectrum.ieee.org/ntsb-investigation-into-deadly-uber-selfdriving-car-crash-reveals-lax-attitude-toward-safety"
+  },
+  {
+   "label": "Smart Cities Dive",
+   "url": "https://www.smartcitiesdive.com/news/ntsb-blames-driver-inadequate-safety-culture-for-uber-av-crash/567673/",
+   "archive_url": "https://web.archive.org/web/201803/https://www.smartcitiesdive.com/news/ntsb-blames-driver-inadequate-safety-culture-for-uber-av-crash/567673/"
+  },
+  {
+   "label": "NPR (2023 plea)",
+   "url": "https://www.npr.org/2023/07/28/1190866476/autonomous-uber-backup-driver-pleads-guilty-death",
+   "archive_url": "https://web.archive.org/web/201803/https://www.npr.org/2023/07/28/1190866476/autonomous-uber-backup-driver-pleads-guilty-death"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

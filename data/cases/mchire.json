@@ -1,0 +1,47 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "mchire",
+ "url": "https://aftercase.io/case/mchire/",
+ "title": "McDonald's AI hiring chatbot (McHire) exposure",
+ "headline": "64M applications exposed",
+ "date": "2025-06",
+ "year": 2025,
+ "category": "Data leaks",
+ "kind": "AI vendor data exposure",
+ "sector": "Retail / HR tech",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Paradox and McDonald's fixed the issues after disclosure"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Security and data protection rules already applied; researchers got in with the password 123456.",
+  "industry": "HR & work",
+  "eu_ai_act_areas": [
+   "high-risk"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "SecurityWeek",
+   "url": "https://www.securityweek.com/mcdonalds-chatbot-recruitment-platform-leaked-64-million-job-applications/amp/",
+   "archive_url": "https://web.archive.org/web/202506/https://www.securityweek.com/mcdonalds-chatbot-recruitment-platform-leaked-64-million-job-applications/amp/"
+  },
+  {
+   "label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/123456-password-exposed-chats-for-64-million-mcdonalds-job-applications/",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

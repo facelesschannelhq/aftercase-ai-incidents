@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "a-levels",
+ "url": "https://aftercase.io/case/a-levels/",
+ "title": "England's A-level grading algorithm",
+ "headline": "39% of grades cut",
+ "date": "2020-08",
+ "year": 2020,
+ "category": "Automated decisions",
+ "kind": "Algorithmic decision harm",
+ "sector": "Education / government",
+ "region": "United Kingdom",
+ "country": "United Kingdom",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Government reversal of the algorithm's grades"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "UK data-protection rules on automated decisions already applied; the grades were withdrawn before any ruling.",
+  "industry": "Government & public services",
+  "eu_ai_act_areas": [
+   "high-risk"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "CNN",
+   "url": "https://amp.cnn.com/cnn/2020/08/17/europe/uk-school-exams-coronavirus-gbr-intl",
+   "archive_url": null
+  },
+  {
+   "label": "Tes",
+   "url": "https://www.tes.com/magazine/archive/u-turn-will-mean-level-and-gcse-teacher-grades-stand",
+   "archive_url": "https://web.archive.org/web/202008/https://www.tes.com/magazine/archive/u-turn-will-mean-level-and-gcse-teacher-grades-stand"
+  },
+  {
+   "label": "The Next Web",
+   "url": "https://thenextweb.com/neural/2020/08/13/algorithm-downgrades-nearly-40-of-english-exam-results-hitting-poorer-students-hardest/",
+   "archive_url": "https://web.archive.org/web/202008/https://thenextweb.com/neural/2020/08/13/algorithm-downgrades-nearly-40-of-english-exam-results-hitting-poorer-students-hardest/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

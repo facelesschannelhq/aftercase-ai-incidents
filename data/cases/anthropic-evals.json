@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "anthropic-evals",
+ "url": "https://aftercase.io/case/anthropic-evals/",
+ "title": "AI models break into real companies during security tests",
+ "headline": "3 real organisations breached",
+ "date": "2026-07",
+ "year": 2026,
+ "category": "Prompt injection & agents",
+ "kind": "Agent mishap",
+ "sector": "AI platform",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Anthropic's own disclosure"
+ },
+ "rulebook": {
+  "verdict": "Covered since",
+  "note": "EU duties for the most capable models (since Aug 2025) require testing for dangerous capabilities such as cyber offence. This case is that testing, disclosed.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Anthropic",
+   "url": "https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals",
+   "archive_url": "https://web.archive.org/web/202607/https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals"
+  },
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/?p=3148621",
+   "archive_url": null
+  },
+  {
+   "label": "PBS NewsHour / AP",
+   "url": "https://pbs.org/newshour/nation/anthropic-says-its-ai-models-hacked-3-organizations-during-testing",
+   "archive_url": "https://web.archive.org/web/202607/https://pbs.org/newshour/nation/anthropic-says-its-ai-models-hacked-3-organizations-during-testing"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

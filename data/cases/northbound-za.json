@@ -1,0 +1,56 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "northbound-za",
+ "url": "https://aftercase.io/case/northbound-za/",
+ "title": "'Legal Genius' citations in Northbound Processing v Diamond Regulator",
+ "headline": "A tool 'trained on South African law' invented cases",
+ "date": "2025-06",
+ "year": 2025,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Legal / courts",
+ "region": "South Africa",
+ "country": "South Africa",
+ "africa_lens": true,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Gauteng High Court judgment"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Counsel's existing duty to the court applied, whatever the tool's marketing said.",
+  "industry": "Legal & courts",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Northbound Processing (Pty) Ltd v South African Diamond and Precious Metals Regulator, Gauteng High Court, Johannesburg",
+   "stage": "Decided: interim relief granted; the legal team referred to the Legal Practice Council",
+   "date": "2025-06-30"
+  }
+ ],
+ "sources": [
+  {
+   "label": "ITWeb",
+   "url": "https://www.itweb.co.za/article/lawyers-face-probe-for-using-hallucinating-genai-in-court/Pero3MZ3221qQb6m",
+   "archive_url": "https://web.archive.org/web/202506/https://www.itweb.co.za/article/lawyers-face-probe-for-using-hallucinating-genai-in-court/Pero3MZ3221qQb6m"
+  },
+  {
+   "label": "GoLegal",
+   "url": "https://www.golegal.co.za/?p=72321",
+   "archive_url": null
+  },
+  {
+   "label": "IOL",
+   "url": "https://iol.co.za/news/crime-and-courts/2025-07-02-when-using-artificial-intelligence-goes-wrong-judge-slams-lawyers-for-legal-bungle/",
+   "archive_url": "https://web.archive.org/web/202506/https://iol.co.za/news/crime-and-courts/2025-07-02-when-using-artificial-intelligence-goes-wrong-judge-slams-lawyers-for-legal-bungle/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

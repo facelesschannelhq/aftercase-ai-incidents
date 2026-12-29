@@ -1,0 +1,55 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "mata-avianca",
+ "url": "https://aftercase.io/case/mata-avianca/",
+ "title": "Lawyers sanctioned for ChatGPT's fake case citations",
+ "headline": "$5,000 sanction",
+ "date": "2023-06",
+ "year": 2023,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Legal",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Federal court sanctions"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Court rules on signing filings already covered it; sanctions followed.",
+  "industry": "Legal & courts",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 0.005,
+  "type": "sanction",
+  "as_reported": "US$5,000"
+ },
+ "proceedings": [
+  {
+   "name": "Mata v. Avianca, Inc., US District Court for the Southern District of New York",
+   "stage": "Decided: $5,000 sanctions order; the client's case dismissed as untimely",
+   "date": "2023-06-22"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Bloomberg Law",
+   "url": "https://news.bloomberglaw.com/litigation/chatgpt-phony-legal-filing-case-gets-lawyers-a-5-000-fine",
+   "archive_url": "https://web.archive.org/web/202306/https://news.bloomberglaw.com/litigation/chatgpt-phony-legal-filing-case-gets-lawyers-a-5-000-fine"
+  },
+  {
+   "label": "American Bar Association",
+   "url": "https://www.americanbar.org/content/aba-cms-dotorg/en/groups/litigation/resources/litigation-news/2023/use-chatgpt-research-bogus-cases-sanctions",
+   "archive_url": "https://web.archive.org/web/202306/https://www.americanbar.org/content/aba-cms-dotorg/en/groups/litigation/resources/litigation-news/2023/use-chatgpt-research-bogus-cases-sanctions"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

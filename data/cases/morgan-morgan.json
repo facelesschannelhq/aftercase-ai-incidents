@@ -1,0 +1,55 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "morgan-morgan",
+ "url": "https://aftercase.io/case/morgan-morgan/",
+ "title": "Morgan & Morgan lawyers sanctioned for AI-invented cases",
+ "headline": "Eight citations, none of them real",
+ "date": "2025-02",
+ "year": 2025,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Legal / courts",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Federal court sanctions order"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Court rules on signing filings (Rule 11) already covered it; sanctions followed.",
+  "industry": "Legal & courts",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 0.005,
+  "type": "sanctions",
+  "as_reported": "US$3,000 + US$1,000 + US$1,000"
+ },
+ "proceedings": [
+  {
+   "name": "Wadsworth v. Walmart Inc., US District Court for the District of Wyoming",
+   "stage": "Decided: Rule 11 sanctions order",
+   "date": "2025-02-24"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Bloomberg Law",
+   "url": "https://news.bloomberglaw.com/litigation/morgan-morgan-lawyers-fined-for-hallucinated-ai-citations",
+   "archive_url": "https://web.archive.org/web/202502/https://news.bloomberglaw.com/litigation/morgan-morgan-lawyers-fined-for-hallucinated-ai-citations"
+  },
+  {
+   "label": "Law360",
+   "url": "https://www.law360.com/legalindustry/articles/2302194/injury-attys-sanctioned-over-ai-hallucinated-case-citations",
+   "archive_url": "https://web.archive.org/web/202502/https://www.law360.com/legalindustry/articles/2302194/injury-attys-sanctioned-over-ai-hallucinated-case-citations"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

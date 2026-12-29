@@ -1,0 +1,61 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "cbex-ai-ponzi",
+ "url": "https://aftercase.io/case/cbex-ai-ponzi/",
+ "title": "CBEX: an 'AI trading' platform collapses across Nigeria and Kenya",
+ "headline": "'Double your money in 30 days', powered by an AI that wasn't there",
+ "date": "2025-04",
+ "year": 2025,
+ "category": "AI-powered attacks",
+ "kind": "AI-washing fraud",
+ "sector": "Finance / crypto",
+ "region": "Nigeria",
+ "country": "Nigeria",
+ "africa_lens": true,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "EFCC investigation and SEC warnings; no court outcome reported"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Securities law already applied: CBEX was not registered with Nigeria's SEC, and the EFCC has brought charges. No verdict yet.",
+  "industry": "Consumer scams",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "EFCC prosecution, Federal High Court, Abuja",
+   "stage": "Two promoters arraigned on an amended three-count charge, pleaded not guilty and granted bail; a further suspect and a company charged separately; trial adjourned; no verdict reported",
+   "date": "2025-10"
+  }
+ ],
+ "sources": [
+  {
+   "label": "TechCabal",
+   "url": "https://techcabal.com/2025/04/19/nigerians-grapple-with-losses-after-cbex-heist/",
+   "archive_url": "https://web.archive.org/web/202504/https://techcabal.com/2025/04/19/nigerians-grapple-with-losses-after-cbex-heist/"
+  },
+  {
+   "label": "The Guardian Nigeria",
+   "url": "https://guardian.ng/?p=2577138",
+   "archive_url": null
+  },
+  {
+   "label": "ICIR: EFCC investigation",
+   "url": "https://www.icirnigeria.org/?p=248067",
+   "archive_url": null
+  },
+  {
+   "label": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2025/6/11/i-invested-in-a-ponzi-scheme-nigerians-fall-victim-to-crypto-scams",
+   "archive_url": "https://web.archive.org/web/202504/https://www.aljazeera.com/features/2025/6/11/i-invested-in-a-ponzi-scheme-nigerians-fall-victim-to-crypto-scams"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

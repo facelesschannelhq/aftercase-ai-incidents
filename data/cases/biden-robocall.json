@@ -1,0 +1,77 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "biden-robocall",
+ "url": "https://aftercase.io/case/biden-robocall/",
+ "title": "Cloned Biden voice robocall before the New Hampshire primary",
+ "headline": "A voice that wasn't the president told people to skip the vote",
+ "date": "2024-01",
+ "year": 2024,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake fraud",
+ "sector": "Elections / telecoms",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "FCC fines, carrier settlement, and a 2025 jury acquittal"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Existing robocall and election rules already applied, and regulators imposed fines under them.",
+  "industry": "Elections & politics",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": {
+  "usd_millions": 7,
+  "type": "fines",
+  "as_reported": "US$6m FCC fine (the consultant) + US$1m civil penalty (Lingo Telecom)"
+ },
+ "proceedings": [
+  {
+   "name": "FCC enforcement against Lingo Telecom",
+   "stage": "Settled: $1m civil penalty and compliance plan",
+   "date": "2024-08"
+  },
+  {
+   "name": "FCC enforcement against the consultant who made the calls",
+   "stage": "Decided: $6m fine finalised",
+   "date": "2024-09"
+  },
+  {
+   "name": "State of New Hampshire criminal prosecution, Belknap County Superior Court",
+   "stage": "Decided: jury acquittal on all counts",
+   "date": "2025-06-13"
+  }
+ ],
+ "sources": [
+  {
+   "label": "FCC (May 2024 proposal)",
+   "url": "https://docs.fcc.gov/public/attachments/DOC-402762A1.pdf",
+   "archive_url": "https://web.archive.org/web/202401/https://docs.fcc.gov/public/attachments/DOC-402762A1.pdf"
+  },
+  {
+   "label": "NHPR",
+   "url": "https://www.nhpr.org/nh-news/2024-09-26/alleged-coordinator-of-biden-robocall-slapped-with-6m-fine",
+   "archive_url": "https://web.archive.org/web/202401/https://www.nhpr.org/nh-news/2024-09-26/alleged-coordinator-of-biden-robocall-slapped-with-6m-fine"
+  },
+  {
+   "label": "KSL / AP (Lingo settlement)",
+   "url": "https://www.ksl.com/article/news/business/company-that-sent-ai-calls-mimicking-joe-biden-to-voters-agrees-to-pay-1m-fine/51106394",
+   "archive_url": "https://web.archive.org/web/202401/https://www.ksl.com/article/news/business/company-that-sent-ai-calls-mimicking-joe-biden-to-voters-agrees-to-pay-1m-fine/51106394"
+  },
+  {
+   "label": "NHPR (June 2025 verdict)",
+   "url": "https://www.nhpr.org/nh-news/2025-06-13/political-operative-fake-biden-robocalls-nh-primary-found-not-guilty",
+   "archive_url": "https://web.archive.org/web/202401/https://www.nhpr.org/nh-news/2025-06-13/political-operative-fake-biden-robocalls-nh-primary-found-not-guilty"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

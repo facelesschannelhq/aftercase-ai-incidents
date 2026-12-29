@@ -1,0 +1,65 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "cruise",
+ "url": "https://aftercase.io/case/cruise/",
+ "title": "Cruise robotaxi drags pedestrian; report omitted it",
+ "headline": "$10m+ penalties & settlement",
+ "date": "2023-10",
+ "year": 2023,
+ "category": "Self-driving & autonomy",
+ "kind": "Autonomous system failure",
+ "sector": "Transport",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "NHTSA consent order and federal prosecution agreement"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Existing crash-reporting rules already applied; the penalties were for how the crash was reported.",
+  "industry": "Transport & vehicles",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 10,
+  "type": "penalties & settlement",
+  "as_reported": "US$1.5m + US$0.5m + at least US$8m"
+ },
+ "proceedings": [
+  {
+   "name": "NHTSA consent order",
+   "stage": "$1.5m civil penalty and corrective action plan",
+   "date": "2024-09-30"
+  },
+  {
+   "name": "US Attorney's Office for the Northern District of California: deferred prosecution agreement",
+   "stage": "$500,000 criminal fine for a false report; three-year agreement",
+   "date": "2024-11-14"
+  }
+ ],
+ "sources": [
+  {
+   "label": "NHTSA",
+   "url": "https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting",
+   "archive_url": null
+  },
+  {
+   "label": "US Attorney, N.D. California",
+   "url": "https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay",
+   "archive_url": "https://web.archive.org/web/202310/https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay"
+  },
+  {
+   "label": "Engadget",
+   "url": "https://www.engadget.com/transportation/gms-cruise-will-pay-a-500000-fine-for-submitting-a-false-accident-report-133041789.html",
+   "archive_url": "https://web.archive.org/web/202310/https://www.engadget.com/transportation/gms-cruise-will-pay-a-500000-fine-for-submitting-a-false-accident-report-133041789.html"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

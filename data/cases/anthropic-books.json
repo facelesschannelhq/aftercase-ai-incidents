@@ -1,0 +1,57 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "anthropic-books",
+ "url": "https://aftercase.io/case/anthropic-books/",
+ "title": "Anthropic pays $1.5bn over pirated training books",
+ "headline": "$1.5bn settlement",
+ "date": "2025-09",
+ "year": 2025,
+ "category": "Fines & lawsuits",
+ "kind": "Copyright / training data",
+ "sector": "AI platform",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Court ruling and approved settlement"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Copyright law already covered pirated copies. The EU added a duty for model makers to have a copyright policy from Aug 2025.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": {
+  "usd_millions": 1500,
+  "type": "settlement",
+  "as_reported": "US$1.5bn"
+ },
+ "proceedings": [
+  {
+   "name": "Bartz v. Anthropic PBC, No. 3:24-cv-05417, US District Court for the Northern District of California",
+   "stage": "Settled: $1.5bn class settlement given final approval",
+   "date": "2026-07-20"
+  }
+ ],
+ "sources": [
+  {
+   "label": "NPR",
+   "url": "https://www.npr.org/2025/09/05/g-s1-87367/anthropic-authors-settlement-pirated-chatbot-training-material",
+   "archive_url": null
+  },
+  {
+   "label": "AP via The Globe and Mail",
+   "url": "https://theglobeandmail.com/investing/markets/indices/DIVQ/pressreleases/3385094/judge-approves-a-1-5b-anthropic-settlement-over-pirated-books-used-to-train-the-claude-chatbot",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

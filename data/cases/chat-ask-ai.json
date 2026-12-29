@@ -1,0 +1,45 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "chat-ask-ai",
+ "url": "https://aftercase.io/case/chat-ask-ai/",
+ "title": "Chat & Ask AI app exposes 300M chatbot messages",
+ "headline": "300M messages, 25M users",
+ "date": "2026-02",
+ "year": 2026,
+ "category": "Data leaks",
+ "kind": "AI vendor data exposure",
+ "sector": "Consumer AI apps",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Security researcher's finding, reported by Malwarebytes and Fox News"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Data protection and security rules already required protecting stored messages; the reported exposure was a database left open.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Malwarebytes",
+   "url": "https://www.malwarebytes.com/blog/news/2026/02/ai-chat-app-leak-exposes-300-million-messages-tied-to-25-million-users",
+   "archive_url": "https://web.archive.org/web/202602/https://www.malwarebytes.com/blog/news/2026/02/ai-chat-app-leak-exposes-300-million-messages-tied-to-25-million-users"
+  },
+  {
+   "label": "Fox News",
+   "url": "https://www.foxnews.com/tech/millions-ai-chat-messages-exposed-app-data-leak.amp",
+   "archive_url": "https://web.archive.org/web/202602/https://www.foxnews.com/tech/millions-ai-chat-messages-exposed-app-data-leak.amp"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

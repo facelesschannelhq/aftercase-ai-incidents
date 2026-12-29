@@ -1,0 +1,53 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "musk-voiceclone-lagos",
+ "url": "https://aftercase.io/case/musk-voiceclone-lagos/",
+ "title": "Lagos arrests over AI-cloned 'Elon Musk' crypto scam",
+ "headline": "A cloned Musk voice sold 'Bitcoin Trading Hub'",
+ "date": "2026-10",
+ "year": 2026,
+ "category": "Deepfakes & voice clones",
+ "kind": "Voice-clone investment fraud",
+ "sector": "Crypto / consumer fraud",
+ "region": "Nigeria",
+ "country": "Nigeria",
+ "africa_lens": true,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "Police arrests; no court outcome reported"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Fraud law covers the alleged scam, but AI frameworks bind honest builders and users, not scammers cloning voices.",
+  "industry": "Consumer scams",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Nigeria Police Force cybercrime investigation, Lagos",
+   "stage": "Arrests; no charges or court outcome reported",
+   "date": "2026-10-14"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Blueprint (Nigeria)",
+   "url": "https://blueprint.ng/?p=856410",
+   "archive_url": null
+  },
+  {
+   "label": "EconoTimes",
+   "url": "https://econotimes.com/Nigeria-Police-Arrest-Nine-in-Cross-Border-Cybercrime-Probes-1762894",
+   "archive_url": "https://web.archive.org/web/202610/https://econotimes.com/Nigeria-Police-Arrest-Nine-in-Cross-Border-Cybercrime-Probes-1762894"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

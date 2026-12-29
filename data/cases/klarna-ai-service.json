@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "klarna-ai-service",
+ "url": "https://aftercase.io/case/klarna-ai-service/",
+ "title": "Klarna's CEO says AI-first customer service went too far",
+ "headline": "Cheaper, and 'lower quality'",
+ "date": "2025-05",
+ "year": 2025,
+ "category": "Automated decisions",
+ "kind": "Automation misjudgement",
+ "sector": "Fintech / customer service",
+ "region": "Sweden",
+ "country": "Sweden",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "The CEO's own public statements"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "The EU now requires telling people they're talking to AI (Aug 2026), but no rule covers how far to automate service.",
+  "industry": "Customer service & retail",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2025-05-08/klarna-turns-from-ai-to-real-person-customer-service",
+   "archive_url": "https://web.archive.org/web/202505/https://www.bloomberg.com/news/articles/2025-05-08/klarna-turns-from-ai-to-real-person-customer-service"
+  },
+  {
+   "label": "Fortune",
+   "url": "https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/",
+   "archive_url": "https://web.archive.org/web/202505/https://fortune.com/2025/05/09/klarna-ai-humans-return-on-investment/"
+  },
+  {
+   "label": "CMSWire: CEO disputes the reversal",
+   "url": "https://www.cmswire.com/contact-center/klarna-ceo-were-giving-ai-more-customer-service-work-not-less/",
+   "archive_url": "https://web.archive.org/web/202505/https://www.cmswire.com/contact-center/klarna-ceo-were-giving-ai-more-customer-service-work-not-less/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

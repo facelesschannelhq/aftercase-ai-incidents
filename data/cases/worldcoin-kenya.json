@@ -1,0 +1,61 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "worldcoin-kenya",
+ "url": "https://aftercase.io/case/worldcoin-kenya/",
+ "title": "Kenya's High Court orders Worldcoin to delete iris data",
+ "headline": "Iris scans of 300,000+ Kenyans ordered deleted",
+ "date": "2025-05",
+ "year": 2025,
+ "category": "Fines & lawsuits",
+ "kind": "Unlawful biometric data collection",
+ "sector": "Digital identity / crypto",
+ "region": "Kenya",
+ "country": "Kenya",
+ "africa_lens": true,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Kenya High Court ruling, 5 May 2025"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Kenya's Data Protection Act already applied; the High Court ruled the collection unlawful.",
+  "industry": "Surveillance & biometrics",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Judicial review in the High Court of Kenya brought by civil-society groups",
+   "stage": "Decided: collection ruled unlawful and deletion ordered (May 2025); the Data Protection Commissioner confirmed deletion in January 2026",
+   "date": "2026-01-20"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Standard (Kenya)",
+   "url": "https://www.standardmedia.co.ke/business/amp/national/article/2001518151/blow-to-worldcoin-as-court-orders-deletion-of-data",
+   "archive_url": null
+  },
+  {
+   "label": "Business Daily Africa",
+   "url": "https://www.businessdailyafrica.com/bd/corporate/technology/worldcoin-deletes-kenyans-biometric-data-after-court-order-6144432",
+   "archive_url": "https://web.archive.org/web/202505/https://www.businessdailyafrica.com/bd/corporate/technology/worldcoin-deletes-kenyans-biometric-data-after-court-order-6144432"
+  },
+  {
+   "label": "Techpoint Africa",
+   "url": "https://techpoint.africa/news/worldcoin-delete-biometric-data-kenya/",
+   "archive_url": "https://web.archive.org/web/202505/https://techpoint.africa/news/worldcoin-delete-biometric-data-kenya/"
+  },
+  {
+   "label": "Nation Africa",
+   "url": "https://nation.africa/kenya/news/worldcoin-intrigues-of-data-privacy--8865170",
+   "archive_url": "https://web.archive.org/web/202505/https://nation.africa/kenya/news/worldcoin-intrigues-of-data-privacy--8865170"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

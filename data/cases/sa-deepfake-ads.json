@@ -1,0 +1,58 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "sa-deepfake-ads",
+ "url": "https://aftercase.io/case/sa-deepfake-ads/",
+ "title": "Deepfake ads of trusted South Africans drain savings",
+ "headline": "Fake Leanne Manas and Motsepe videos sell scams",
+ "date": "2024-03",
+ "year": 2024,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake investment fraud",
+ "sector": "Financial services / social media",
+ "region": "South Africa",
+ "country": "South Africa",
+ "africa_lens": true,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "FSCA warnings; the people impersonated spoke out"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "The financial regulator could only warn the public; no framework makes ad platforms block deepfake ads.",
+  "industry": "Consumer scams",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Public warnings by South Africa's Financial Sector Conduct Authority (FSCA)",
+   "stage": "Warnings issued; no prosecution reported",
+   "date": "2025-06-13"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Mail & Guardian",
+   "url": "https://mg.co.za/?p=649835",
+   "archive_url": "https://web.archive.org/web/202403/https://mg.co.za/?p=649835"
+  },
+  {
+   "label": "TimesLIVE (FSCA warning)",
+   "url": "https://www.timeslive.co.za/news/sci-tech/2025-06-13-beware-of-fake-videos-of-ramaphosa-motsepe-in-investment-scams-fsca/",
+   "archive_url": "https://web.archive.org/web/202403/https://www.timeslive.co.za/news/sci-tech/2025-06-13-beware-of-fake-videos-of-ramaphosa-motsepe-in-investment-scams-fsca/"
+  },
+  {
+   "label": "Daily Maverick",
+   "url": "https://www.dailymaverick.co.za/article/2024-03-04-deepfakes-in-south-africa-protecting-your-image-online-is-the-key-to-fighting-them/",
+   "archive_url": "https://web.archive.org/web/202403/https://www.dailymaverick.co.za/article/2024-03-04-deepfakes-in-south-africa-protecting-your-image-online-is-the-key-to-fighting-them/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

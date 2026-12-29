@@ -1,0 +1,76 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "waymo-school-buses",
+ "url": "https://aftercase.io/case/waymo-school-buses/",
+ "title": "Waymo recalls robotaxi software after passing stopped school buses",
+ "headline": "19 times past a stop arm in one school district",
+ "date": "2025-12",
+ "year": 2025,
+ "category": "Self-driving & autonomy",
+ "kind": "Autonomous driving failure",
+ "sector": "Transport",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Waymo's recall filing (25E084); NHTSA recall query and NTSB investigation open"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Vehicle safety law already covered it: the recall and the regulator's query worked as designed.",
+  "industry": "Transport & vehicles",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "NHTSA Preliminary Evaluation PE25013",
+   "stage": "Closed with Waymo's recall 25E084",
+   "date": "2026-11-06"
+  },
+  {
+   "name": "NHTSA Recall Query RQ26006",
+   "stage": "Open: checking whether the recall fixed the problem",
+   "date": "2026-11-06"
+  },
+  {
+   "name": "NTSB investigation HWY26FH007",
+   "stage": "Open",
+   "date": "2026-01-23"
+  }
+ ],
+ "sources": [
+  {
+   "label": "NHTSA recall report 25E084",
+   "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E084-7732.pdf",
+   "archive_url": "https://web.archive.org/web/202512/https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E084-7732.pdf"
+  },
+  {
+   "label": "NPR",
+   "url": "https://www.npr.org/2025/12/06/nx-s1-5635614/waymo-school-buses-recall",
+   "archive_url": "https://web.archive.org/web/202512/https://www.npr.org/2025/12/06/nx-s1-5635614/waymo-school-buses-recall"
+  },
+  {
+   "label": "Axios",
+   "url": "https://www.axios.com/2025/12/05/waymo-recall-school-buses",
+   "archive_url": "https://web.archive.org/web/202512/https://www.axios.com/2025/12/05/waymo-recall-school-buses"
+  },
+  {
+   "label": "NHTSA: PE25013 closing resume and RQ26006",
+   "url": "https://static.nhtsa.gov/odi/inv/2025/INCLA-PE25013-57429.pdf",
+   "archive_url": "https://web.archive.org/web/202512/https://static.nhtsa.gov/odi/inv/2025/INCLA-PE25013-57429.pdf"
+  },
+  {
+   "label": "NTSB investigation HWY26FH007",
+   "url": "https://www.ntsb.gov/investigations/Pages/HWY26FH007.aspx",
+   "archive_url": "https://web.archive.org/web/202512/https://www.ntsb.gov/investigations/Pages/HWY26FH007.aspx"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

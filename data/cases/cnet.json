@@ -1,0 +1,47 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "cnet",
+ "url": "https://aftercase.io/case/cnet/",
+ "title": "CNET corrects most of its AI-written articles",
+ "headline": "41 of 77 stories corrected",
+ "date": "2023-01",
+ "year": 2023,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Media",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "CNET's corrections and editor's note"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "EU law now requires disclosing AI-written text on public-interest matters unless an editor takes responsibility; whether money explainers count is untested.",
+  "industry": "Media & publishing",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Engadget",
+   "url": "https://www.engadget.com/cnet-corrected-41-of-its-77-ai-written-articles-201519489.html?guccounter=1",
+   "archive_url": "https://web.archive.org/web/202301/https://www.engadget.com/cnet-corrected-41-of-its-77-ai-written-articles-201519489.html?guccounter=1"
+  },
+  {
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/sanfrancisco/news/cnets-decision-to-write-stories-with-ai-backfires",
+   "archive_url": "https://web.archive.org/web/202301/https://www.cbsnews.com/sanfrancisco/news/cnets-decision-to-write-stories-with-ai-backfires"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

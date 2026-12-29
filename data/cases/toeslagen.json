@@ -1,0 +1,72 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "toeslagen",
+ "url": "https://aftercase.io/case/toeslagen/",
+ "title": "Dutch childcare benefits scandal",
+ "headline": "26,000 parents; govt resigned",
+ "date": "2013",
+ "year": 2013,
+ "category": "Automated decisions",
+ "kind": "Algorithmic decision harm",
+ "sector": "Government",
+ "region": "Netherlands",
+ "country": "Netherlands",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Parliamentary inquiry, regulator's fine and the cabinet's resignation"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Data protection and anti-discrimination law already applied; the regulator fined the tax authority.",
+  "industry": "Government & public services",
+  "eu_ai_act_areas": [
+   "high-risk"
+  ]
+ },
+ "cost": {
+  "usd_millions": 540,
+  "type": "compensation",
+  "as_reported": "€500m set aside"
+ },
+ "proceedings": [
+  {
+   "name": "Dutch parliamentary inquiry into the childcare benefits scandal",
+   "stage": "Final report",
+   "date": "2020-12-17"
+  },
+  {
+   "name": "Dutch Data Protection Authority fine against the Tax Administration",
+   "stage": "€2.75m fine; not contested",
+   "date": "2021-12"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Amnesty International",
+   "url": "https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/",
+   "archive_url": "https://web.archive.org/web/2013/https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/"
+  },
+  {
+   "label": "The Guardian via PressReader",
+   "url": "https://www.pressreader.com/usa/the-guardian-usa/20210116/281711207296255",
+   "archive_url": "https://web.archive.org/web/2013/https://www.pressreader.com/usa/the-guardian-usa/20210116/281711207296255"
+  },
+  {
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/dutch-government-cabinet-mark-rutte-resign-child-welfare-scandal",
+   "archive_url": "https://web.archive.org/web/2013/https://www.cbsnews.com/news/dutch-government-cabinet-mark-rutte-resign-child-welfare-scandal"
+  },
+  {
+   "label": "RTÉ",
+   "url": "https://www.rte.ie/news/2021/0115/1190006-netherlands-politics",
+   "archive_url": "https://web.archive.org/web/2013/https://www.rte.ie/news/2021/0115/1190006-netherlands-politics"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

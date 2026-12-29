@@ -1,0 +1,51 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "disney-nullbulge",
+ "url": "https://aftercase.io/case/disney-nullbulge/",
+ "title": "Fake AI art tool leads to Disney Slack leak",
+ "headline": "1.1TB leaked",
+ "date": "2024-07",
+ "year": 2024,
+ "category": "Supply chain & vendors",
+ "kind": "AI supply chain malware",
+ "sector": "Media",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "US Attorney's Office, Central District of California"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Malware law covers the attacker; no framework covers vetting AI tools that staff download.",
+  "industry": "Media & publishing",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Federal criminal case, US District Court for the Central District of California",
+   "stage": "Guilty plea to two felony counts (2025); sentenced to one year and three months in prison",
+   "date": "2026"
+  }
+ ],
+ "sources": [
+  {
+   "label": "US Attorney, C.D. California",
+   "url": "https://www.justice.gov/usao-cdca/pr/santa-clarita-man-agrees-plead-guilty-hacking-disney-employees-computer-downloading",
+   "archive_url": "https://web.archive.org/web/202407/https://www.justice.gov/usao-cdca/pr/santa-clarita-man-agrees-plead-guilty-hacking-disney-employees-computer-downloading"
+  },
+  {
+   "label": "404 Media",
+   "url": "https://404media.co/man-who-hacked-disney-with-malicious-ai-tool-pleads-guilty",
+   "archive_url": "https://web.archive.org/web/202407/https://404media.co/man-who-hacked-disney-with-malicious-ai-tool-pleads-guilty"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

@@ -1,0 +1,42 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "ai-espionage",
+ "url": "https://aftercase.io/case/ai-espionage/",
+ "title": "First reported AI-orchestrated espionage campaign",
+ "headline": "~30 targets",
+ "date": "2025-09",
+ "year": 2025,
+ "category": "AI-powered attacks",
+ "kind": "AI-enabled cyberattack",
+ "sector": "Multiple",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Anthropic's own report"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Makers of the most capable models must now assess misuse risks, but nothing binding governs AI agents run by state-backed attackers.",
+  "industry": "Software & developer tools",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Anthropic",
+   "url": "https://www.anthropic.com/news/disrupting-AI-espionage?bbpage=1",
+   "archive_url": "https://web.archive.org/web/202509/https://www.anthropic.com/news/disrupting-AI-espionage?bbpage=1"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

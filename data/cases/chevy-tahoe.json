@@ -1,0 +1,47 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "chevy-tahoe",
+ "url": "https://aftercase.io/case/chevy-tahoe/",
+ "title": "Dealer chatbot agrees to sell a Tahoe for $1",
+ "headline": "Tahoe \"sold\" for $1",
+ "date": "2023-12",
+ "year": 2023,
+ "category": "Prompt injection & agents",
+ "kind": "Prompt injection",
+ "sector": "Automotive retail",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Screenshots and press reports; the chatbot was taken down"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Only voluntary guidance covers testing customer chatbots against prompt injection.",
+  "industry": "Customer service & retail",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "GM Authority",
+   "url": "https://gmauthority.com/blog/2023/12/gm-dealer-chat-bot-agrees-to-sell-2024-chevy-tahoe-for-1/amp/",
+   "archive_url": "https://web.archive.org/web/202312/https://gmauthority.com/blog/2023/12/gm-dealer-chat-bot-agrees-to-sell-2024-chevy-tahoe-for-1/amp/"
+  },
+  {
+   "label": "AI Incident Database",
+   "url": "https://incidentdatabase.ai/reports/3520",
+   "archive_url": "https://web.archive.org/web/202312/https://incidentdatabase.ai/reports/3520"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

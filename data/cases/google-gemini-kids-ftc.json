@@ -1,0 +1,65 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "google-gemini-kids-ftc",
+ "url": "https://aftercase.io/case/google-gemini-kids-ftc/",
+ "title": "Google agrees to pay a record $1 billion over Gemini switched on for children",
+ "headline": "On by default for under-13s, the FTC says",
+ "date": "2026-12",
+ "year": 2026,
+ "category": "Fines & lawsuits",
+ "kind": "Children's privacy",
+ "sector": "Consumer AI apps",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "Proposed FTC settlement filed in US federal court; awaiting a judge's approval"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "The US children's privacy law (COPPA, 1998) already applied: the FTC needed no AI-specific law to act on a chatbot switched on for under-13s.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 1000,
+  "type": "fine",
+  "as_reported": "US$1 billion civil penalty (proposed order awaiting court approval)"
+ },
+ "proceedings": [
+  {
+   "name": "FTC v. Google, complaint and stipulated order, US District Court for the Northern District of California",
+   "stage": "Proposed settlement filed; takes effect only once a judge approves and signs it",
+   "date": "2026-12-16"
+  }
+ ],
+ "sources": [
+  {
+   "label": "US Federal Trade Commission press release, 16 Dec 2026",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "archive_url": null
+  },
+  {
+   "label": "Fortune",
+   "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+   "archive_url": null
+  },
+  {
+   "label": "Deadline",
+   "url": "https://deadline.com/2026/12/google-record-ftc-settlement-childrens-privacy-gemini-1237252514/",
+   "archive_url": null
+  },
+  {
+   "label": "Hunton Andrews Kurth privacy blog",
+   "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

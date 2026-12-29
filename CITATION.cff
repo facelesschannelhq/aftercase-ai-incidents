@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Aftercase AI incident case files"
+authors:
+  - name: "Aftercase"
+    website: "https://aftercase.io"
+url: "https://aftercase.io/data/"
+repository-code: "https://github.com/facelesschannelhq/aftercase-ai-incidents"
+license: CC-BY-4.0
+keywords:
+  - AI incidents
+  - AI safety
+  - AI governance
+  - AI risk
+  - deepfakes
+  - EU AI Act

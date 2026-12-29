@@ -1,0 +1,221 @@
+{
+ "name": "aftercase-ai-incidents",
+ "title": "Aftercase AI incident case files",
+ "homepage": "https://aftercase.io/data/",
+ "version": "2026-12-28",
+ "created": "2026-12-28T00:00:00Z",
+ "description": "103 documented AI incidents from 2013 to 2026, each with a status, linked sources and, where a source publishes one, the documented cost.",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0 International"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Aftercase",
+   "path": "https://aftercase.io",
+   "role": "author"
+  }
+ ],
+ "resources": [
+  {
+   "name": "cases",
+   "path": "aftercase-cases.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Aftercase case ID. Also the case page address: aftercase.io/case/<id>/"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "The case page on aftercase.io, with the full write-up"
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "Case title"
+     },
+     {
+      "name": "headline",
+      "type": "string",
+      "description": "Short label for the case, often its headline figure"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "When the incident happened: year and month (YYYY-MM), or year only"
+     },
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "Year of the incident"
+     },
+     {
+      "name": "category",
+      "type": "string",
+      "description": "One of the ten Aftercase categories, such as Deepfakes & voice clones"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Type of incident"
+     },
+     {
+      "name": "sector",
+      "type": "string",
+      "description": "Sector of the organisation involved"
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "Where it happened, as shown on the case page"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Main country. Empty when the case is global"
+     },
+     {
+      "name": "africa_lens",
+      "type": "boolean",
+      "description": "Part of the Africa lens"
+     },
+     {
+      "name": "status_code",
+      "type": "string",
+      "description": "decided, record, reported or pending"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Decided or settled; On the record; Reported; Still open"
+     },
+     {
+      "name": "status_basis",
+      "type": "string",
+      "description": "What the status rests on, for example a court ruling or the organisation's own statement"
+     },
+     {
+      "name": "rulebook_verdict",
+      "type": "string",
+      "description": "Aftercase's rulebook grade: Already covered (a rule already applied at the time), Covered since (an AI-specific rule covers it now), Weak spot, or Not covered yet. It grades the rules, not the organisation"
+     },
+     {
+      "name": "rulebook_note",
+      "type": "string",
+      "description": "One line on why the case got that grade"
+     },
+     {
+      "name": "industry",
+      "type": "string",
+      "description": "Industry, as grouped on the rulebook scorecard"
+     },
+     {
+      "name": "eu_ai_act_areas",
+      "type": "string",
+      "description": "EU AI Act areas involved: ban (Article 5), transparency (Article 50), general-purpose models, high-risk (Annex III). Several are separated by \" | \""
+     },
+     {
+      "name": "cost_usd_millions",
+      "type": "number",
+      "description": "Documented cost in US$ millions, only where a source publishes a figure. Converted at approximate rates (see aftercase.io/method/)"
+     },
+     {
+      "name": "cost_type",
+      "type": "string",
+      "description": "What the cost is: money stolen, fine, settlement, compensation or write-down"
+     },
+     {
+      "name": "cost_as_reported",
+      "type": "string",
+      "description": "The figure as the source reports it, in its original currency"
+     },
+     {
+      "name": "proceedings",
+      "type": "string",
+      "description": "Court or regulator proceedings: name, stage and date. Several are separated by \" | \""
+     },
+     {
+      "name": "source_count",
+      "type": "integer",
+      "description": "Number of linked sources"
+     },
+     {
+      "name": "sources",
+      "type": "string",
+      "description": "Each source as \"label <url>\", separated by \" | \""
+     },
+     {
+      "name": "published",
+      "type": "date",
+      "description": "When the case was first published on Aftercase"
+     },
+     {
+      "name": "last_updated",
+      "type": "date",
+      "description": "When the case was last updated"
+     }
+    ],
+    "primaryKey": "id"
+   }
+  },
+  {
+   "name": "sources",
+   "path": "aftercase-sources.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "case_id",
+      "type": "string",
+      "description": "Aftercase case ID"
+     },
+     {
+      "name": "case_title",
+      "type": "string",
+      "description": "Case title"
+     },
+     {
+      "name": "source_number",
+      "type": "integer",
+      "description": "Position of the source on the case page (E1, E2, ...)"
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "description": "Publisher or record, as named on the case page"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Link to the source"
+     },
+     {
+      "name": "archive_url",
+      "type": "string",
+      "description": "Internet Archive copy, where we have one"
+     }
+    ],
+    "foreignKeys": [
+     {
+      "fields": "case_id",
+      "reference": {
+       "resource": "cases",
+       "fields": "id"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

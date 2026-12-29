@@ -1,0 +1,57 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "hk-romance",
+ "url": "https://aftercase.io/case/hk-romance/",
+ "title": "Hong Kong deepfake romance-investment syndicate",
+ "headline": "US$46m stolen",
+ "date": "2024-10",
+ "year": 2024,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake fraud",
+ "sector": "Consumer fraud / crypto",
+ "region": "Hong Kong / Asia",
+ "country": "Hong Kong",
+ "africa_lens": false,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "Police arrests; no court outcome reported"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Fraud law covers the syndicate; AI rules don't reach organised groups using face-swaps.",
+  "industry": "Consumer scams",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": {
+  "usd_millions": 46,
+  "type": "stolen",
+  "as_reported": "HK$360m+ (about US$46m)"
+ },
+ "proceedings": [
+  {
+   "name": "Hong Kong Police Force investigation (conspiracy to defraud)",
+   "stage": "27 arrested; no court outcome reported",
+   "date": "2024-10-14"
+  }
+ ],
+ "sources": [
+  {
+   "label": "RTHK",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1774480-20241014.htm",
+   "archive_url": "https://web.archive.org/web/202410/https://news.rthk.hk/rthk/en/component/k2/1774480-20241014.htm"
+  },
+  {
+   "label": "South China Morning Post",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3282345/hong-kong-fraudsters-use-deepfake-tech-swindle-love-struck-men-out-hk360-million",
+   "archive_url": "https://web.archive.org/web/202410/https://www.scmp.com/news/hong-kong/law-and-crime/article/3282345/hong-kong-fraudsters-use-deepfake-tech-swindle-love-struck-men-out-hk360-million"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

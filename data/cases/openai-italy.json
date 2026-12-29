@@ -1,0 +1,73 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "openai-italy",
+ "url": "https://aftercase.io/case/openai-italy/",
+ "title": "Italy fines OpenAI €15m; a Rome court annuls it",
+ "headline": "€15m fine, annulled on appeal",
+ "date": "2024-12",
+ "year": 2024,
+ "category": "Fines & lawsuits",
+ "kind": "Regulatory fine",
+ "sector": "AI platform",
+ "region": "Italy / EU",
+ "country": "Italy",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Garante decision, annulled by the Court of Rome on 18 March 2026"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "EU data protection law already applied; the court annulled the fine over which authority should act, not over the rules.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Decision no. 755 of Italy's data protection authority (Garante)",
+   "stage": "€15m fine and information campaign ordered",
+   "date": "2024-11-02"
+  },
+  {
+   "name": "OpenAI's challenge in the Court of Rome (Tribunale di Roma)",
+   "stage": "Decided: the Garante's decision annulled in full on competence grounds; the conduct itself was not ruled on",
+   "date": "2026-03-18"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Garante (press release)",
+   "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/print/10085432",
+   "archive_url": "https://web.archive.org/web/202412/https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/print/10085432"
+  },
+  {
+   "label": "Lewis Silkin",
+   "url": "https://www.lewissilkin.com/en/insights/2025/01/14/openai-faces-15-million-fine-as-the-italian-garante-strikes-again-102jtqc",
+   "archive_url": "https://web.archive.org/web/202412/https://www.lewissilkin.com/en/insights/2025/01/14/openai-faces-15-million-fine-as-the-italian-garante-strikes-again-102jtqc"
+  },
+  {
+   "label": "Euronews",
+   "url": "https://www.euronews.com/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection",
+   "archive_url": "https://web.archive.org/web/202412/https://www.euronews.com/2024/12/20/italys-privacy-watchdog-fines-openai-15-million-after-probe-into-chatgpt-data-collection"
+  },
+  {
+   "label": "Wilson Sonsini (Court of Rome ruling)",
+   "url": "https://www.wsgr.com/en/insights/openai-prevails-in-landmark-italian-ai-and-gdpr-enforcement-case.html",
+   "archive_url": "https://web.archive.org/web/202412/https://www.wsgr.com/en/insights/openai-prevails-in-landmark-italian-ai-and-gdpr-enforcement-case.html"
+  },
+  {
+   "label": "Digital Policy Alert (annulment, 18 March 2026)",
+   "url": "https://digitalpolicyalert.org/event/38611-italian-court-cancelled-eur-15-million-italian-data-protection-authority-fine-against-openai",
+   "archive_url": "https://web.archive.org/web/202412/https://digitalpolicyalert.org/event/38611-italian-court-cancelled-eur-15-million-italian-data-protection-authority-fine-against-openai"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

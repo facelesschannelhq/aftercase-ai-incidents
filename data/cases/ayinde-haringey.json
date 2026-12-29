@@ -1,0 +1,60 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "ayinde-haringey",
+ "url": "https://aftercase.io/case/ayinde-haringey/",
+ "title": "High Court warning after fake citations in Ayinde v Haringey",
+ "headline": "Five cases that never existed, in a housing claim",
+ "date": "2025-06",
+ "year": 2025,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Legal / courts",
+ "region": "United Kingdom",
+ "country": "United Kingdom",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "High Court of England and Wales judgment"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "The duty not to mislead the court already covered it; the judgment set out what courts expect.",
+  "industry": "Legal & courts",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 0.00508,
+  "type": "wasted costs",
+  "as_reported": "£2,000 each, barrister and law centre (about US$5,080)"
+ },
+ "proceedings": [
+  {
+   "name": "R (Ayinde) v London Borough of Haringey and Al-Haroun v Qatar National Bank, [2025] EWHC 1383 (Admin), High Court of England and Wales",
+   "stage": "Decided: no contempt proceedings; lawyers referred to their regulators",
+   "date": "2025-06-06"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Judiciary of England and Wales (judgment)",
+   "url": "https://www.judiciary.uk/wp-content/uploads/2025/06/Ayinde-v-London-Borough-of-Haringey-and-Al-Haroun-v-Qatar-National-Bank.pdf",
+   "archive_url": "https://web.archive.org/web/202506/https://www.judiciary.uk/wp-content/uploads/2025/06/Ayinde-v-London-Borough-of-Haringey-and-Al-Haroun-v-Qatar-National-Bank.pdf"
+  },
+  {
+   "label": "Legal Cheek",
+   "url": "https://www.legalcheek.com/2025/06/high-court-warns-lawyers-over-ai-use-after-fake-cases-cited-in-submissions/",
+   "archive_url": "https://web.archive.org/web/202506/https://www.legalcheek.com/2025/06/high-court-warns-lawyers-over-ai-use-after-fake-cases-cited-in-submissions/"
+  },
+  {
+   "label": "Hausfeld",
+   "url": "https://www.hausfeld.com/what-we-think/perspectives-blogs/fake-it-til-you-get-referred-to-the-sra",
+   "archive_url": "https://web.archive.org/web/202506/https://www.hausfeld.com/what-we-think/perspectives-blogs/fake-it-til-you-get-referred-to-the-sra"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

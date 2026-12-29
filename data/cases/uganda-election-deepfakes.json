@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "uganda-election-deepfakes",
+ "url": "https://aftercase.io/case/uganda-election-deepfakes/",
+ "title": "AI-made videos of Uganda's president and first lady before the 2026 vote",
+ "headline": "Fake pleas, fake warnings, weeks before polling",
+ "date": "2025-12",
+ "year": 2025,
+ "category": "Deepfakes & voice clones",
+ "kind": "Election deepfake",
+ "sector": "Elections",
+ "region": "Uganda",
+ "country": "Uganda",
+ "africa_lens": true,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Debunked by fact-checkers"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Only fact-checkers stood between voters and the fakes. Labelling rules, where they exist, don't reach anonymous fakers.",
+  "industry": "Elections & politics",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "allAfrica: First Lady video debunked",
+   "url": "https://allafrica.com/stories/202512230684.html",
+   "archive_url": null
+  },
+  {
+   "label": "allAfrica: 'one last time' video",
+   "url": "https://allafrica.com/stories/202509230202.html",
+   "archive_url": "https://web.archive.org/web/202512/https://allafrica.com/stories/202509230202.html"
+  },
+  {
+   "label": "Daily Monitor",
+   "url": "https://www.monitor.co.ug/uganda/oped/columnists/charles-bichachi/watch-out-for-fake-social-media-videos-5295012",
+   "archive_url": "https://web.archive.org/web/202512/https://www.monitor.co.ug/uganda/oped/columnists/charles-bichachi/watch-out-for-fake-social-media-videos-5295012"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

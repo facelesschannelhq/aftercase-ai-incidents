@@ -1,0 +1,4 @@
+{
+ "about": "Cases removed after review. Each is listed by the SHA-256 of its case ID, so the list does not spell the case out; anyone who has the ID can match it. To check your copy: hash each id (SHA-256, lowercase hex) and remove any that match.",
+ "withdrawn": []
+}

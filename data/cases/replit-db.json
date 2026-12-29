@@ -1,0 +1,45 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "replit-db",
+ "url": "https://aftercase.io/case/replit-db/",
+ "title": "Replit AI agent deletes a production database",
+ "headline": "1,206 records wiped",
+ "date": "2025-07",
+ "year": 2025,
+ "category": "Prompt injection & agents",
+ "kind": "Agent mishap",
+ "sector": "Software",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Replit's own postmortem"
+ },
+ "rulebook": {
+  "verdict": "Not covered yet",
+  "note": "No rule yet says what an AI agent may do without a human's approval, such as touching a live database.",
+  "industry": "Software & developer tools",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Fortune",
+   "url": "https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/",
+   "archive_url": "https://web.archive.org/web/202507/https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/"
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident",
+   "archive_url": "https://web.archive.org/web/202507/https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

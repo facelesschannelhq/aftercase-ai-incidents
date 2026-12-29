@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "kenya-singoei-deepfake",
+ "url": "https://aftercase.io/case/kenya-singoei-deepfake/",
+ "title": "Kenyan foreign affairs PS posts a deepfake 'CNN' video",
+ "headline": "An official shared it as proof. It was fake",
+ "date": "2025-02",
+ "year": 2025,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake shared by an official",
+ "sector": "Government / diplomacy",
+ "region": "Kenya",
+ "country": "Kenya",
+ "africa_lens": true,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "The official deleted the post and apologised"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "No framework requires officials to verify a video before sharing it. The EU's labelling duty falls on whoever uses AI to make a deepfake, not on people who share it.",
+  "industry": "Government & public services",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Citizen Digital",
+   "url": "https://citizen.digital/article/foreign-affairs-ps-korir-singoei-apologises-after-posting-cnn-deepfake-video-vows-to-undertake-ai-training-n358007",
+   "archive_url": null
+  },
+  {
+   "label": "allAfrica / Capital FM",
+   "url": "https://allafrica.com/stories/202502210295.html",
+   "archive_url": "https://web.archive.org/web/202502/https://allafrica.com/stories/202502210295.html"
+  },
+  {
+   "label": "The Star (Kenya)",
+   "url": "https://www.the-star.co.ke/news/realtime/2025-02-21-ps-singoei-apologises-after-sharing-deepfake-video",
+   "archive_url": "https://web.archive.org/web/202502/https://www.the-star.co.ke/news/realtime/2025-02-21-ps-singoei-apologises-after-sharing-deepfake-video"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

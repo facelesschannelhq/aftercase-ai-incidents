@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "sama-kenya",
+ "url": "https://aftercase.io/case/sama-kenya/",
+ "title": "Kenyan workers paid under $2 an hour to filter ChatGPT's toxic data",
+ "headline": "$1.32–$2 an hour to label the internet's worst text",
+ "date": "2023-01",
+ "year": 2023,
+ "category": "Supply chain & vendors",
+ "kind": "AI supply-chain labour harm",
+ "sector": "AI development / outsourcing",
+ "region": "Kenya",
+ "country": "Kenya",
+ "africa_lens": true,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "TIME investigation; Sama's and OpenAI's responses included"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "OECD's 2024 update urges responsible business conduct across the AI supply chain, but nothing binding protects data labellers.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "TIME",
+   "url": "https://time.com/6247678/openai-chatgpt-kenya-workers/",
+   "archive_url": "https://web.archive.org/web/202301/https://time.com/6247678/openai-chatgpt-kenya-workers/"
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2023/01/20/kenyan_workers_chatgpt/",
+   "archive_url": "https://web.archive.org/web/202301/https://www.theregister.com/2023/01/20/kenyan_workers_chatgpt/"
+  },
+  {
+   "label": "Business & Human Rights Resource Centre",
+   "url": "https://www.business-humanrights.org/en/latest-news/openai-and-sama-hired-underpaid-workers-in-kenia-to-filter-toxic-content-for-chatgpt",
+   "archive_url": "https://web.archive.org/web/202301/https://www.business-humanrights.org/en/latest-news/openai-and-sama-hired-underpaid-workers-in-kenia-to-filter-toxic-content-for-chatgpt"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

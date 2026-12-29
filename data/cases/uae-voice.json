@@ -1,0 +1,62 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "uae-voice",
+ "url": "https://aftercase.io/case/uae-voice/",
+ "title": "Voice-cloned director tricks UAE bank manager",
+ "headline": "US$35m stolen",
+ "date": "2020-01",
+ "year": 2020,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake fraud",
+ "sector": "Banking",
+ "region": "United Arab Emirates",
+ "country": "United Arab Emirates",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "US court filings"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Fraud law covers the crime; no framework sets payment checks against cloned voices.",
+  "industry": "Corporate payments",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": {
+  "usd_millions": 35,
+  "type": "stolen",
+  "as_reported": "US$35m"
+ },
+ "proceedings": [
+  {
+   "name": "UAE criminal investigation, revealed through a US federal court application for evidence",
+   "stage": "Investigation; no outcome reported",
+   "date": "2021-10"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Dark Reading",
+   "url": "https://www.darkreading.com:443/cyberattacks-data-breaches/deepfake-audio-scores-35-million-in-corporate-heist",
+   "archive_url": null
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2021/10/16/ai_in_brief/",
+   "archive_url": "https://web.archive.org/web/202001/https://www.theregister.com/2021/10/16/ai_in_brief/"
+  },
+  {
+   "label": "OECD AI Incidents Monitor",
+   "url": "https://oecd.ai/en/incidents/2021-10-15-3fe4",
+   "archive_url": "https://web.archive.org/web/202001/https://oecd.ai/en/incidents/2021-10-15-3fe4"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

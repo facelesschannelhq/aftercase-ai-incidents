@@ -1,0 +1,47 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "al-azhar-imam-deepfake-ads",
+ "url": "https://aftercase.io/case/al-azhar-imam-deepfake-ads/",
+ "title": "Deepfake ads use Al-Azhar's Grand Imam to sell medicines",
+ "headline": "A religious leader's face and voice, selling cures",
+ "date": "2026-09",
+ "year": 2026,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake advertising",
+ "sector": "Religion / health products",
+ "region": "Egypt",
+ "country": "Egypt",
+ "africa_lens": true,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Warning from Al-Azhar's Media Centre"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Advertising and medicine rules exist, but no framework makes ad platforms catch deepfake endorsements before they run.",
+  "industry": "Consumer scams",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/575728.aspx",
+   "archive_url": null
+  },
+  {
+   "label": "OECD AI Incidents Monitor",
+   "url": "https://oecd.ai/en/incidents/2026-09-01-bf09",
+   "archive_url": "https://web.archive.org/web/202609/https://oecd.ai/en/incidents/2026-09-01-bf09"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

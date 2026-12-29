@@ -1,0 +1,55 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "itutor",
+ "url": "https://aftercase.io/case/itutor/",
+ "title": "iTutorGroup: hiring software rejected older applicants",
+ "headline": "$365,000 settlement",
+ "date": "2023-08",
+ "year": 2023,
+ "category": "Bias & discrimination",
+ "kind": "Bias",
+ "sector": "Education / HR",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "EEOC consent decree"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "US age-discrimination law already applied; the EEOC settled under it.",
+  "industry": "HR & work",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 0.365,
+  "type": "settlement",
+  "as_reported": "US$365,000"
+ },
+ "proceedings": [
+  {
+   "name": "EEOC v. iTutorGroup, Inc., No. 1:22-cv-02565, US District Court for the Eastern District of New York",
+   "stage": "Settled: consent decree, $365,000",
+   "date": "2023-09-08"
+  }
+ ],
+ "sources": [
+  {
+   "label": "EEOC",
+   "url": "https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+   "archive_url": "https://web.archive.org/web/202308/https://eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit"
+  },
+  {
+   "label": "Reuters via AOL",
+   "url": "https://www.aol.com/news/tutoring-firm-settles-us-agencys-201900275.html",
+   "archive_url": "https://web.archive.org/web/202308/https://www.aol.com/news/tutoring-firm-settles-us-agencys-201900275.html"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

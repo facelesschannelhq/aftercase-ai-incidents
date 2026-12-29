@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "moltbook",
+ "url": "https://aftercase.io/case/moltbook/",
+ "title": "Moltbook: vibe-coded AI agent network leaks 1.5M keys",
+ "headline": "1.5M API keys exposed",
+ "date": "2026-01",
+ "year": 2026,
+ "category": "Data leaks",
+ "kind": "Vibe-coding exposure",
+ "sector": "AI platform",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Wiz security research; the database was secured after disclosure"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Basic security rules already required protecting API keys; building with AI doesn't change that.",
+  "industry": "Software & developer tools",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Wiz",
+   "url": "https://wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys",
+   "archive_url": "https://web.archive.org/web/202601/https://wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys"
+  },
+  {
+   "label": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/02/02/ai-agent-social-network-moltbook-left-millions-credentials-publicly-exposed/",
+   "archive_url": "https://web.archive.org/web/202601/https://siliconangle.com/2026/02/02/ai-agent-social-network-moltbook-left-millions-credentials-publicly-exposed/"
+  },
+  {
+   "label": "SecurityBrief UK",
+   "url": "https://securitybrief.co.uk/story/moltbook-vibe-coded-flaw-exposed-ai-chats-keys",
+   "archive_url": "https://web.archive.org/web/202601/https://securitybrief.co.uk/story/moltbook-vibe-coded-flaw-exposed-ai-chats-keys"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

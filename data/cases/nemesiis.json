@@ -1,0 +1,62 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "nemesiis",
+ "url": "https://aftercase.io/case/nemesiis/",
+ "title": "NemesIIS: AI-assisted attacks on US government servers",
+ "headline": "81 govt servers in 13 hours",
+ "date": "2026-12",
+ "year": 2026,
+ "category": "AI-powered attacks",
+ "kind": "AI-enabled cyberattack",
+ "sector": "Government",
+ "region": "United States / global",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Microsoft's security update and CISA's Known Exploited Vulnerabilities listing"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Makers of the most capable models must assess cyber misuse under EU rules since Aug 2025, but no framework sets how fast defenders must patch against AI-speed attacks.",
+  "industry": "Government & public services",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "eSecurity Planet (Infrawatch)",
+   "url": "https://www.esecurityplanet.com/threats/news-nemesiis-us-government-server-backdoors/",
+   "archive_url": "https://web.archive.org/web/202612/https://www.esecurityplanet.com/threats/news-nemesiis-us-government-server-backdoors/"
+  },
+  {
+   "label": "SecurityWeek",
+   "url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+   "archive_url": "https://web.archive.org/web/202612/https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks"
+  },
+  {
+   "label": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/?p=394122",
+   "archive_url": null
+  },
+  {
+   "label": "SOCRadar",
+   "url": "https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/",
+   "archive_url": "https://web.archive.org/web/202612/https://socradar.io/blog/global-nemesiis-campaign-cve-2026-142748/"
+  },
+  {
+   "label": "Field Effect",
+   "url": "https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved",
+   "archive_url": "https://web.archive.org/web/202612/https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

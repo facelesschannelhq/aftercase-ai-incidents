@@ -1,0 +1,58 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "kenya-ruto-ai-images",
+ "url": "https://aftercase.io/case/kenya-ruto-ai-images/",
+ "title": "Kenyan activist charged over AI images showing President Ruto as dead",
+ "headline": "AI images, and a test of the cybercrime law",
+ "date": "2026-01",
+ "year": 2026,
+ "category": "Deepfakes & voice clones",
+ "kind": "Synthetic images and the law",
+ "sector": "Politics / free expression",
+ "region": "Kenya",
+ "country": "Kenya",
+ "africa_lens": true,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "Criminal charge, not yet decided"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "A 2018 cybercrime law is being applied to AI images, which rights groups criticise. No framework draws the line between satire and harm; EU law asks only for a light disclosure on satire.",
+  "industry": "Elections & politics",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Criminal case at Milimani Law Courts, Nairobi, under section 22(1) of the Computer Misuse and Cybercrimes Act",
+   "stage": "Charged; pleaded not guilty; at pre-trial stage when last reported; no verdict reported",
+   "date": "2026-01-19"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Citizen Digital",
+   "url": "https://citizen.digital/article/atheists-leader-mumia-charged-over-publishing-false-images-of-president-ruto-on-hospital-bed-n375277",
+   "archive_url": "https://web.archive.org/web/202601/https://citizen.digital/article/atheists-leader-mumia-charged-over-publishing-false-images-of-president-ruto-on-hospital-bed-n375277"
+  },
+  {
+   "label": "allAfrica / Capital FM",
+   "url": "https://allafrica.com/stories/202601190004.html",
+   "archive_url": "https://web.archive.org/web/202601/https://allafrica.com/stories/202601190004.html"
+  },
+  {
+   "label": "EWN / AFP (earlier cases)",
+   "url": "https://www.ewn.co.za/kenya-student-on-trial-for-fake-caption-of-ruto-funeral",
+   "archive_url": "https://web.archive.org/web/202601/https://www.ewn.co.za/kenya-student-on-trial-for-fake-caption-of-ruto-funeral"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

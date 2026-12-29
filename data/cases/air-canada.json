@@ -1,0 +1,57 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "air-canada",
+ "url": "https://aftercase.io/case/air-canada/",
+ "title": "Air Canada liable for its chatbot",
+ "headline": "CA$812 ruling, big precedent",
+ "date": "2024-02",
+ "year": 2024,
+ "category": "Wrong answers",
+ "kind": "Chatbot liability",
+ "sector": "Airline",
+ "region": "Canada",
+ "country": "Canada",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "British Columbia Civil Resolution Tribunal decision"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Existing law on misrepresentation already applied: the tribunal held the airline to its chatbot's words.",
+  "industry": "Customer service & retail",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": {
+  "usd_millions": 0.0006,
+  "type": "damages",
+  "as_reported": "CA$812"
+ },
+ "proceedings": [
+  {
+   "name": "Moffatt v. Air Canada, 2024 BCCRT 149, British Columbia Civil Resolution Tribunal",
+   "stage": "Decided: Air Canada ordered to pay CA$812.02",
+   "date": "2024-02-14"
+  }
+ ],
+ "sources": [
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2024/02/15/air_canada_chatbot_fine/",
+   "archive_url": "https://web.archive.org/web/202402/https://www.theregister.com/2024/02/15/air_canada_chatbot_fine/"
+  },
+  {
+   "label": "American Bar Association",
+   "url": "https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/",
+   "archive_url": "https://web.archive.org/web/202402/https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

@@ -1,0 +1,58 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "syri-netherlands",
+ "url": "https://aftercase.io/case/syri-netherlands/",
+ "title": "Dutch court halts SyRI welfare-fraud risk scoring",
+ "headline": "A black-box risk score on welfare claimants",
+ "date": "2020-02",
+ "year": 2020,
+ "category": "Automated decisions",
+ "kind": "Algorithmic decision harm",
+ "sector": "Government / welfare",
+ "region": "Netherlands",
+ "country": "Netherlands",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Hague District Court ruling"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Human-rights law already applied: the court ruled the scheme breached the right to privacy.",
+  "industry": "Government & public services",
+  "eu_ai_act_areas": [
+   "high-risk"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "NJCM et al. v State of the Netherlands, ECLI:NL:RBDHA:2020:865, Hague District Court",
+   "stage": "Decided: SyRI legislation declared without binding effect",
+   "date": "2020-02-05"
+  }
+ ],
+ "sources": [
+  {
+   "label": "Rechtspraak (Hague District Court)",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/2020/02/syri-legislation-in-breach-of-european-convention-on-human-rights",
+   "archive_url": "https://web.archive.org/web/202002/https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/2020/02/syri-legislation-in-breach-of-european-convention-on-human-rights"
+  },
+  {
+   "label": "Human Rights Watch",
+   "url": "https://www.hrw.org/news/2020/02/06/dutch-ruling-victory-rights-poor",
+   "archive_url": "https://web.archive.org/web/202002/https://www.hrw.org/news/2020/02/06/dutch-ruling-victory-rights-poor"
+  },
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2020/02/06/blackbox-welfare-fraud-detection-system-breaches-human-rights-dutch-court-rules",
+   "archive_url": "https://web.archive.org/web/202002/https://techcrunch.com/2020/02/06/blackbox-welfare-fraud-detection-system-breaches-human-rights-dutch-court-rules"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

@@ -1,0 +1,47 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "ferrari-ceo-deepfake",
+ "url": "https://aftercase.io/case/ferrari-ceo-deepfake/",
+ "title": "Ferrari executive stops a cloned-CEO call with one question",
+ "headline": "The voice had the CEO's accent. Not his memory",
+ "date": "2024-07",
+ "year": 2024,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake fraud (attempted)",
+ "sector": "Automotive",
+ "region": "Italy",
+ "country": "Italy",
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Reported by Bloomberg"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Stopped by one question, not by a rule. Frameworks leave payment checks against voice clones to each company.",
+  "industry": "Corporate payments",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Fortune / Bloomberg",
+   "url": "https://fortune.com/2024/07/27/ferrari-deepfake-attempt-scammer-security-question-ceo-benedetto-vigna-cybersecurity-ai/",
+   "archive_url": "https://web.archive.org/web/202407/https://fortune.com/2024/07/27/ferrari-deepfake-attempt-scammer-security-question-ceo-benedetto-vigna-cybersecurity-ai/"
+  },
+  {
+   "label": "MIT Sloan Management Review",
+   "url": "https://sloanreview.mit.edu/article/how-ferrari-hit-the-brakes-on-a-deepfake-ceo/",
+   "archive_url": "https://web.archive.org/web/202407/https://sloanreview.mit.edu/article/how-ferrari-hit-the-brakes-on-a-deepfake-ceo/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

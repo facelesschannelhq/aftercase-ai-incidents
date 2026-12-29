@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "shadowray",
+ "url": "https://aftercase.io/case/shadowray/",
+ "title": "ShadowRay: AI compute clusters hijacked",
+ "headline": "Thousands of AI servers reported hit",
+ "date": "2024-03",
+ "year": 2024,
+ "category": "AI-powered attacks",
+ "kind": "AI infrastructure attack",
+ "sector": "AI infrastructure",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Oligo Security research; the maintainer disputed that it was a bug"
+ },
+ "rulebook": {
+  "verdict": "Not covered yet",
+  "note": "No framework yet sets baseline security for AI computing clusters; NIST's Cyber AI Profile was still a draft in 2026.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Oligo Security",
+   "url": "https://oligo.security/blog/shadowray-attack-ai-workloads-actively-exploited-in-the-wild",
+   "archive_url": "https://web.archive.org/web/202403/https://oligo.security/blog/shadowray-attack-ai-workloads-actively-exploited-in-the-wild"
+  },
+  {
+   "label": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-ray-framework-flaw-to-breach-servers-hijack-resources/?web_view=true",
+   "archive_url": null
+  },
+  {
+   "label": "The Register",
+   "url": "https://www.theregister.com/2025/11/18/selfreplicating_botnet_ray_clusters/",
+   "archive_url": "https://web.archive.org/web/202403/https://www.theregister.com/2025/11/18/selfreplicating_botnet_ray_clusters/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

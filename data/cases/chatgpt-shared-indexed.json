@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "chatgpt-shared-indexed",
+ "url": "https://aftercase.io/case/chatgpt-shared-indexed/",
+ "title": "Shared ChatGPT conversations turn up in Google search",
+ "headline": "A checkbox made private chats searchable",
+ "date": "2025-07",
+ "year": 2025,
+ "category": "Data leaks",
+ "kind": "Data exposure by design",
+ "sector": "AI assistant",
+ "region": "United States / global",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "OpenAI removed the feature"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Data protection law already required privacy by design; one checkbox made private chats public.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines",
+   "archive_url": "https://web.archive.org/web/202507/https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines"
+  },
+  {
+   "label": "Malwarebytes",
+   "url": "https://www.malwarebytes.com/nl/blog/news/2025/08/openai-kills-short-lived-experiment-where-chatgpt-chats-could-be-found-on-google",
+   "archive_url": "https://web.archive.org/web/202507/https://www.malwarebytes.com/nl/blog/news/2025/08/openai-kills-short-lived-experiment-where-chatgpt-chats-could-be-found-on-google"
+  },
+  {
+   "label": "Windows Central",
+   "url": "https://www.windowscentral.com/artificial-intelligence/openai-chatgpt/chatgpt-chats-wont-show-up-on-google-anymore-heres-how-to-remove-your-shared-links",
+   "archive_url": "https://web.archive.org/web/202507/https://www.windowscentral.com/artificial-intelligence/openai-chatgpt/chatgpt-chats-wont-show-up-on-google-anymore-heres-how-to-remove-your-shared-links"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

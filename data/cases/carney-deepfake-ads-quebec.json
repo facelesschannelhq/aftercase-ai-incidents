@@ -1,0 +1,58 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "carney-deepfake-ads-quebec",
+ "url": "https://aftercase.io/case/carney-deepfake-ads-quebec/",
+ "title": "A Quebec court lets scam victims sue Google over deepfake Carney crypto ads",
+ "headline": "The ads used a deepfake of the Prime Minister",
+ "date": "2026-11",
+ "year": 2026,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake scam ads",
+ "sector": "Advertising",
+ "region": "Canada",
+ "country": "Canada",
+ "africa_lens": false,
+ "status": {
+  "code": "pending",
+  "label": "Still open",
+  "basis": "Class action authorised; merits not yet heard"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Deepfake labels under Article 50 bind honest makers, not scammers. Whether an ad platform must answer for impersonation ads is being tested in court, not settled in law.",
+  "industry": "Consumer scams",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [
+  {
+   "name": "Class action against Google, Quebec Superior Court",
+   "stage": "Authorised on 17 Nov 2026 to proceed on the merits; liability not decided",
+   "date": "2026-11-17"
+  }
+ ],
+ "sources": [
+  {
+   "label": "CBC News",
+   "url": "https://www.cbc.ca/news/canada/montreal/class-action-lawsuit-google-carney-deepfakes-cryptocurrency-9.7443779",
+   "archive_url": null
+  },
+  {
+   "label": "The Canadian Press via Canada News Media",
+   "url": "https://canadanewsmedia.ca/quebec-court-oks-class-action-over-carney-deepfake-ads/",
+   "archive_url": null
+  },
+  {
+   "label": "CTV News / The Canadian Press",
+   "url": "https://ctvnews.ca/montreal/article/quebec-court-authorizes-class-action-against-google-over-carney-deepfakes",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "vibe-hacking",
+ "url": "https://aftercase.io/case/vibe-hacking/",
+ "title": "'Vibe hacking': AI coding agent used for data extortion",
+ "headline": "17 orgs; up to $500k ransoms",
+ "date": "2025-08",
+ "year": 2025,
+ "category": "AI-powered attacks",
+ "kind": "AI-enabled cyberattack",
+ "sector": "Healthcare, government, emergency services, religious",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Anthropic's own report"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Makers of the most capable models must assess misuse, but extortion with an AI coding agent sits outside any AI rule aimed at users.",
+  "industry": "Software & developer tools",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Anthropic",
+   "url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
+   "archive_url": "https://web.archive.org/web/202508/https://www.anthropic.com/news/detecting-countering-misuse-aug-2025"
+  },
+  {
+   "label": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2025-08-27/anthropic-says-attacker-used-ai-tool-in-widespread-hacks",
+   "archive_url": "https://web.archive.org/web/202508/https://www.bloomberg.com/news/articles/2025-08-27/anthropic-says-attacker-used-ai-tool-in-widespread-hacks"
+  },
+  {
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/tech/security/hacker-used-ai-automate-unprecedented-cybercrime-spree-anthropic-says-rcna227309",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

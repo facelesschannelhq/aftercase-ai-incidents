@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "echoleak",
+ "url": "https://aftercase.io/case/echoleak/",
+ "title": "EchoLeak: zero-click prompt injection in Microsoft 365 Copilot",
+ "headline": "CVSS 9.3, zero-click",
+ "date": "2025-06",
+ "year": 2025,
+ "category": "Prompt injection & agents",
+ "kind": "Prompt injection",
+ "sector": "Enterprise software",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Microsoft's security fix"
+ },
+ "rulebook": {
+  "verdict": "Not covered yet",
+  "note": "Outside high-risk systems (whose EU rules wait until Dec 2027), no binding rule covers prompt injection in everyday office software.",
+  "industry": "Software & developer tools",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "SecurityWeek",
+   "url": "https://www.securityweek.com/echoleak-ai-attack-enabled-theft-of-sensitive-data-via-microsoft-365-copilot/",
+   "archive_url": "https://web.archive.org/web/202506/https://www.securityweek.com/echoleak-ai-attack-enabled-theft-of-sensitive-data-via-microsoft-365-copilot/"
+  },
+  {
+   "label": "arXiv case study",
+   "url": "https://arxiv.org/html/2509.10540v1",
+   "archive_url": "https://web.archive.org/web/202506/https://arxiv.org/html/2509.10540v1"
+  },
+  {
+   "label": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/microsoft-365-copilot-zeroclick-ai",
+   "archive_url": "https://web.archive.org/web/202506/https://www.infosecurity-magazine.com/news/microsoft-365-copilot-zeroclick-ai"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

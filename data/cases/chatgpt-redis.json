@@ -1,0 +1,45 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "chatgpt-redis",
+ "url": "https://aftercase.io/case/chatgpt-redis/",
+ "title": "ChatGPT bug exposed users' chat titles and payment details",
+ "headline": "1.2% of Plus users exposed",
+ "date": "2023-03",
+ "year": 2023,
+ "category": "Data leaks",
+ "kind": "AI vendor data exposure",
+ "sector": "AI platform",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "OpenAI's own postmortem"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Security and breach-notification rules already applied to the bug.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "OpenAI",
+   "url": "https://openai.com/blog/march-20-chatgpt-outage",
+   "archive_url": "https://web.archive.org/web/202303/https://openai.com/blog/march-20-chatgpt-outage"
+  },
+  {
+   "label": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/chatgpt-vulnerability-payment/",
+   "archive_url": "https://web.archive.org/web/202303/https://www.infosecurity-magazine.com/news/chatgpt-vulnerability-payment/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

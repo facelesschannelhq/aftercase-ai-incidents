@@ -1,0 +1,57 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "traore-ai-propaganda",
+ "url": "https://aftercase.io/case/traore-ai-propaganda/",
+ "title": "Hundreds of deepfake music videos glorify Burkina Faso's junta leader",
+ "headline": "Beyoncé, Rihanna and R. Kelly never sang for him",
+ "date": "2025-05",
+ "year": 2025,
+ "category": "Deepfakes & voice clones",
+ "kind": "Synthetic propaganda",
+ "sector": "Politics / social media",
+ "region": "Burkina Faso",
+ "country": "Burkina Faso",
+ "africa_lens": true,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "Documented by FRANCE 24 Observers and fact-checkers"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Synthetic propaganda from mostly unidentified creators sits beyond any AI rule; only platforms' own policies apply.",
+  "industry": "Elections & politics",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "FRANCE 24 Observers (via AI Incident Database #1094)",
+   "url": "https://incidentdatabase.ai/cite/1094/",
+   "archive_url": "https://web.archive.org/web/202505/https://incidentdatabase.ai/cite/1094/"
+  },
+  {
+   "label": "FRANCE 24 Observers via Yahoo: 344 AI films",
+   "url": "https://au.news.yahoo.com/macrons-nephew-arrested-burkina-faso-143551845.html",
+   "archive_url": "https://web.archive.org/web/202505/https://au.news.yahoo.com/macrons-nephew-arrested-burkina-faso-143551845.html"
+  },
+  {
+   "label": "AFP via Citizen Digital",
+   "url": "https://citizen.digital/article/fake-ai-videos-of-r-kelly-pope-spread-cult-of-burkina-junta-chief-n366520",
+   "archive_url": "https://web.archive.org/web/202505/https://citizen.digital/article/fake-ai-videos-of-r-kelly-pope-spread-cult-of-burkina-junta-chief-n366520"
+  },
+  {
+   "label": "New Lines Magazine",
+   "url": "https://newlinesmag.com/reportage/africas-ai-strongmen/",
+   "archive_url": "https://web.archive.org/web/202505/https://newlinesmag.com/reportage/africas-ai-strongmen/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

@@ -1,0 +1,55 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "deloitte-newfoundland",
+ "url": "https://aftercase.io/case/deloitte-newfoundland/",
+ "title": "False citations in Deloitte's $1.6m Newfoundland health workforce plan",
+ "headline": "A $1.6m plan, citing papers nobody wrote",
+ "date": "2025-11",
+ "year": 2025,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Consulting / government",
+ "region": "Canada",
+ "country": "Canada",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Deloitte acknowledged the citation errors and revised the report"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Professional standards already required checking cited sources, whatever tool helped find them.",
+  "industry": "Consulting & professional services",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "The Independent (N.L.)",
+   "url": "https://theindependent.ca/news/lji/deloitte-breaks-silence-on-n-l-healthcare-report/",
+   "archive_url": "https://web.archive.org/web/202511/https://theindependent.ca/news/lji/deloitte-breaks-silence-on-n-l-healthcare-report/"
+  },
+  {
+   "label": "CTV News",
+   "url": "https://www.ctvnews.ca/canada/newfoundland-and-labrador/article/nl-government-pledges-strict-review-on-ai-use-after-more-false-citations-found-in-reports/",
+   "archive_url": "https://web.archive.org/web/202511/https://www.ctvnews.ca/canada/newfoundland-and-labrador/article/nl-government-pledges-strict-review-on-ai-use-after-more-false-citations-found-in-reports/"
+  },
+  {
+   "label": "Fortune",
+   "url": "https://fortune.com/2025/11/25/deloitte-caught-fabricated-ai-generated-research-million-dollar-report-canada-government/",
+   "archive_url": "https://web.archive.org/web/202511/https://fortune.com/2025/11/25/deloitte-caught-fabricated-ai-generated-research-million-dollar-report-canada-government/"
+  },
+  {
+   "label": "CTV News (Deloitte's statement)",
+   "url": "https://www.ctvnews.ca/canada/newfoundland-and-labrador/article/nl-government-pledges-strict-review-on-ai-use-after-more-false-citations-found-in-reports/",
+   "archive_url": "https://web.archive.org/web/202511/https://www.ctvnews.ca/canada/newfoundland-and-labrador/article/nl-government-pledges-strict-review-on-ai-use-after-more-false-citations-found-in-reports/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

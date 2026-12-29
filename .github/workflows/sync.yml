@@ -1,0 +1,30 @@
+name: Sync from aftercase.io
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download and verify
+        run: python scripts/sync.py
+      - name: Publish the latest snapshot only
+        # One commit, no history: when a case is withdrawn on aftercase.io,
+        # it leaves this repository's history too (see "Corrections").
+        run: |
+          if git diff --quiet -- data && [ -z "$(git status --porcelain data)" ]; then echo "no change"; exit 0; fi
+          VERSION=$(python -c "import json;print(json.load(open('data/datapackage.json'))['version'])")
+          git config user.name "aftercase-sync"
+          git config user.email "hello@aftercase.io"
+          git checkout --orphan snapshot
+          git add -A
+          git commit -m "Aftercase data, version $VERSION"
+          git branch -M snapshot main
+          git push --force origin main

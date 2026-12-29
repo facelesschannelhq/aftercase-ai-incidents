@@ -1,0 +1,75 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "robodebt",
+ "url": "https://aftercase.io/case/robodebt/",
+ "title": "Robodebt: automated welfare debts",
+ "headline": "A$2.4bn+ total cost",
+ "date": "2016",
+ "year": 2016,
+ "category": "Automated decisions",
+ "kind": "Algorithmic decision harm",
+ "sector": "Government",
+ "region": "Australia",
+ "country": "Australia",
+ "africa_lens": false,
+ "status": {
+  "code": "decided",
+  "label": "Decided or settled",
+  "basis": "Federal Court orders made by consent, settlements and a royal commission"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Existing law already applied: the debts were declared unlawful.",
+  "industry": "Government & public services",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 1584,
+  "type": "cost to government",
+  "as_reported": "over A$2.4bn"
+ },
+ "proceedings": [
+  {
+   "name": "Amato v Commonwealth, Federal Court of Australia",
+   "stage": "Decided: consent orders declaring an income-averaged debt unlawful",
+   "date": "2019-11-27"
+  },
+  {
+   "name": "Royal Commission into the Robodebt Scheme",
+   "stage": "Final report",
+   "date": "2023-07-07"
+  },
+  {
+   "name": "Prygodicz v Commonwealth of Australia and the class action appeal, Federal Court of Australia",
+   "stage": "Settled: second settlement of A$548.5m approved",
+   "date": "2026-06-23"
+  }
+ ],
+ "sources": [
+  {
+   "label": "SBS News",
+   "url": "https://www.sbs.com.au/news/article/robodebt-class-action-compensation-whats-next-for-victims/yturl57q3",
+   "archive_url": "https://web.archive.org/web/2016/https://www.sbs.com.au/news/article/robodebt-class-action-compensation-whats-next-for-victims/yturl57q3"
+  },
+  {
+   "label": "RNZ",
+   "url": "https://www.rnz.co.nz/news/top/572102/australia-agrees-to-record-528-million-payout-to-victims-of-illegal-debt-recovery-scheme",
+   "archive_url": null
+  },
+  {
+   "label": "Attorney-General (media release)",
+   "url": "https://ministers.ag.gov.au/node/1884",
+   "archive_url": null
+  },
+  {
+   "label": "SBS News (approval)",
+   "url": "https://www.sbs.com.au/news/article/robotdebt-victims-class-action-settlement-approved/sd5arll0g",
+   "archive_url": "https://web.archive.org/web/2016/https://www.sbs.com.au/news/article/robotdebt-victims-class-action-settlement-approved/sd5arll0g"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

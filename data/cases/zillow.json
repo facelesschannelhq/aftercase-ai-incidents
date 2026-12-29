@@ -1,0 +1,54 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "zillow",
+ "url": "https://aftercase.io/case/zillow/",
+ "title": "Zillow Offers pricing algorithm",
+ "headline": "Up to $569m written down",
+ "date": "2021-11",
+ "year": 2021,
+ "category": "Automated decisions",
+ "kind": "Model failure, financial loss",
+ "sector": "Real estate",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Zillow's SEC filings"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Only voluntary model-risk guidance applied to a non-bank's pricing algorithm.",
+  "industry": "Housing & real estate",
+  "eu_ai_act_areas": []
+ },
+ "cost": {
+  "usd_millions": 569,
+  "type": "written down",
+  "as_reported": "up to US$569m"
+ },
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2021-11-02/zillow-shuts-down-home-flipping-business-after-racking-up-losses",
+   "archive_url": "https://web.archive.org/web/202111/https://www.bloomberg.com/news/articles/2021-11-02/zillow-shuts-down-home-flipping-business-after-racking-up-losses"
+  },
+  {
+   "label": "Zillow 10-Q (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1617640/000161764021000087/z-20210930.htm",
+   "archive_url": "https://web.archive.org/web/202111/https://www.sec.gov/Archives/edgar/data/1617640/000161764021000087/z-20210930.htm"
+  },
+  {
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/news/zillow-layoffs-closing-zillow-offers-selling-homes",
+   "archive_url": "https://web.archive.org/web/202111/https://www.cbsnews.com/news/zillow-layoffs-closing-zillow-offers-selling-homes"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "taco-bell-voice-ai",
+ "url": "https://aftercase.io/case/taco-bell-voice-ai/",
+ "title": "Taco Bell rethinks drive-thru voice AI after '18,000 waters'",
+ "headline": "The bot took an order no person would",
+ "date": "2025-08",
+ "year": 2025,
+ "category": "Automated decisions",
+ "kind": "Product failure",
+ "sector": "Restaurants",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Taco Bell's public comments on its rollout"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Only voluntary guidance (NIST, ISO/IEC 42001) covers testing an AI before customers meet it.",
+  "industry": "Customer service & retail",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/?p=3041262",
+   "archive_url": null
+  },
+  {
+   "label": "CNET (via AOL)",
+   "url": "https://www.aol.com/2-million-ai-orders-taco-213600853.html",
+   "archive_url": null
+  },
+  {
+   "label": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/quick-service/taco-bell-s-drive-thru-voice-ai-expands-to-nearly-900-restaurants",
+   "archive_url": "https://web.archive.org/web/202508/https://www.nrn.com/quick-service/taco-bell-s-drive-thru-voice-ai-expands-to-nearly-900-restaurants"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

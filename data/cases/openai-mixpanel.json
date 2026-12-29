@@ -1,0 +1,50 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "openai-mixpanel",
+ "url": "https://aftercase.io/case/openai-mixpanel/",
+ "title": "OpenAI API users exposed through analytics vendor Mixpanel",
+ "headline": "API users' data exposed",
+ "date": "2025-11",
+ "year": 2025,
+ "category": "Supply chain & vendors",
+ "kind": "AI vendor supply chain",
+ "sector": "AI platform",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "OpenAI's own notice to users"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "Data protection law already makes companies answerable for the vendors that handle their users' data.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": []
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "OpenAI",
+   "url": "https://openai.com/index/mixpanel-incident/",
+   "archive_url": "https://web.archive.org/web/202511/https://openai.com/index/mixpanel-incident/"
+  },
+  {
+   "label": "SiliconANGLE",
+   "url": "https://siliconangle.com/2025/11/27/mixpanel-breach-compromises-openai-api-users-account-data/",
+   "archive_url": "https://web.archive.org/web/202511/https://siliconangle.com/2025/11/27/mixpanel-breach-compromises-openai-api-users-account-data/"
+  },
+  {
+   "label": "Mixpanel (incident notice)",
+   "url": "https://mixpanel.com/blog/sms-security-incident/",
+   "archive_url": null
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

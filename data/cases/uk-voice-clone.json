@@ -1,0 +1,51 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "uk-voice-clone",
+ "url": "https://aftercase.io/case/uk-voice-clone/",
+ "title": "Voice-cloned CEO tricks UK energy firm",
+ "headline": "€220,000 stolen",
+ "date": "2019-03",
+ "year": 2019,
+ "category": "Deepfakes & voice clones",
+ "kind": "Deepfake fraud",
+ "sector": "Energy",
+ "region": "United Kingdom / Germany",
+ "country": "United Kingdom",
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "The insurer's account to the Wall Street Journal"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Fraud law covers the crime; no framework sets payment checks against cloned voices.",
+  "industry": "Corporate payments",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": {
+  "usd_millions": 0.243,
+  "type": "stolen",
+  "as_reported": "€220,000 (about US$243,000)"
+ },
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Sophos",
+   "url": "https://www.sophos.com/en-us/blog/scammers-deepfake-ceos-voice-to-talk-underling-into-243000-transfer",
+   "archive_url": "https://web.archive.org/web/201903/https://www.sophos.com/en-us/blog/scammers-deepfake-ceos-voice-to-talk-underling-into-243000-transfer"
+  },
+  {
+   "label": "AI Incident Database (WSJ excerpt)",
+   "url": "https://incidentdatabase.ai/reports/1653/",
+   "archive_url": "https://web.archive.org/web/201903/https://incidentdatabase.ai/reports/1653/"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

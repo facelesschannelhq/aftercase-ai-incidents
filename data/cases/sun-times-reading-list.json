@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "sun-times-reading-list",
+ "url": "https://aftercase.io/case/sun-times-reading-list/",
+ "title": "Newspapers print a summer reading list of books that don't exist",
+ "headline": "Real authors, invented books",
+ "date": "2025-05",
+ "year": 2025,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Media / publishing",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "The Chicago Sun-Times' statement and apology"
+ },
+ "rulebook": {
+  "verdict": "Already covered",
+  "note": "The syndicator's own policy already banned undisclosed AI. EU rules on labelling AI text may now also apply to such content.",
+  "industry": "Media & publishing",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "NPR",
+   "url": "https://www.npr.org/2025/05/20/nx-s1-5405022/fake-book-list-ai-chicago-sun-times",
+   "archive_url": null
+  },
+  {
+   "label": "NBC News",
+   "url": "https://www.nbcnews.com/tech/tech-news/chicago-sun-admits-summer-book-guide-included-fake-ai-generated-titles-rcna208325",
+   "archive_url": null
+  },
+  {
+   "label": "Chicago Sun-Times statement",
+   "url": "https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section?ignoreCache=1",
+   "archive_url": "https://web.archive.org/web/202505/https://chicago.suntimes.com/press-room/2025/05/20/chicago-sun-times-response-to-may-18-special-section?ignoreCache=1"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

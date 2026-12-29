@@ -1,0 +1,47 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "nyc-mycity",
+ "url": "https://aftercase.io/case/nyc-mycity/",
+ "title": "New York City's chatbot tells businesses to break the law",
+ "headline": "Illegal advice from city",
+ "date": "2024-03",
+ "year": 2024,
+ "category": "Wrong answers",
+ "kind": "Hallucination",
+ "sector": "Government",
+ "region": "United States",
+ "country": "United States",
+ "africa_lens": false,
+ "status": {
+  "code": "reported",
+  "label": "Reported",
+  "basis": "The Markup's testing; the city updated the tool"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "The laws were clear; nothing required the city to test its chatbot's answers before launch.",
+  "industry": "Government & public services",
+  "eu_ai_act_areas": [
+   "transparency"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "The Markup",
+   "url": "https://themarkup.org/news/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law",
+   "archive_url": "https://web.archive.org/web/202403/https://themarkup.org/news/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law"
+  },
+  {
+   "label": "Reuters via AOL",
+   "url": "https://www.aol.com/news/york-city-defends-ai-chatbot-223343213.html",
+   "archive_url": "https://web.archive.org/web/202403/https://www.aol.com/news/york-city-defends-ai-chatbot-223343213.html"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}

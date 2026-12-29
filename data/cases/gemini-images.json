@@ -1,0 +1,52 @@
+{
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Source: Aftercase (https://aftercase.io/data/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+ "dataset": "https://aftercase.io/data/aftercase-cases.json",
+ "id": "gemini-images",
+ "url": "https://aftercase.io/case/gemini-images/",
+ "title": "Google pauses Gemini's images of people",
+ "headline": "Feature paused worldwide",
+ "date": "2024-02",
+ "year": 2024,
+ "category": "Automated decisions",
+ "kind": "Model failure, reputation",
+ "sector": "Technology",
+ "region": "Global",
+ "country": null,
+ "africa_lens": false,
+ "status": {
+  "code": "record",
+  "label": "On the record",
+  "basis": "Google's own statement"
+ },
+ "rulebook": {
+  "verdict": "Weak spot",
+  "note": "Only voluntary guidance covers how a model handles images of people; the company paused it itself.",
+  "industry": "AI & tech platforms",
+  "eu_ai_act_areas": [
+   "general-purpose models"
+  ]
+ },
+ "cost": null,
+ "proceedings": [],
+ "sources": [
+  {
+   "label": "Google",
+   "url": "https://blog.google/products/gemini/gemini-image-generation-issue/",
+   "archive_url": "https://web.archive.org/web/202402/https://blog.google/products/gemini/gemini-image-generation-issue/"
+  },
+  {
+   "label": "CBS News",
+   "url": "https://www.cbsnews.com/amp/news/google-gemini-app-image-completely-unacceptable-pichai-letter",
+   "archive_url": "https://web.archive.org/web/202402/https://www.cbsnews.com/amp/news/google-gemini-app-image-completely-unacceptable-pichai-letter"
+  },
+  {
+   "label": "TechCrunch",
+   "url": "https://techcrunch.com/2024/02/22/google-gemini-image-pause-people/amp",
+   "archive_url": "https://web.archive.org/web/202402/https://techcrunch.com/2024/02/22/google-gemini-image-pause-people/amp"
+  }
+ ],
+ "published": "2026-12-21",
+ "last_updated": "2026-12-23"
+}
